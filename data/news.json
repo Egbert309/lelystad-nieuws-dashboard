@@ -1,32 +1,6 @@
 {
-  "updated": "2026-11-28T21:07:29.010801+00:00",
+  "updated": "2026-11-28T22:07:35.072792+00:00",
   "sources": {
-    "NOS": [
-      {
-        "title": "Meer ruimte voor dronevliegers, regels rond vijf luchthavens versoepeld",
-        "link": "https://nos.nl/l/2641257",
-        "published": "Fri, 27 Nov 2026 15:16:21 +0100",
-        "summary": ""
-      },
-      {
-        "title": "Podcast De Monarchie: waarom zijn er zo weinig vrouwen commissaris van de Koning?",
-        "link": "https://nos.nl/l/2640989",
-        "published": "Wed, 25 Nov 2026 16:30:02 +0100",
-        "summary": ""
-      },
-      {
-        "title": "Gewonden bij botsing tussen bus en vrachtwagen bij Lelystad",
-        "link": "https://nos.nl/l/2640944",
-        "published": "Wed, 25 Nov 2026 10:26:03 +0100",
-        "summary": ""
-      },
-      {
-        "title": "Lijnbus wordt opengereten door vrachtwagen met heipalen, meerdere gewonden",
-        "link": "https://nos.nl/l/2640937",
-        "published": "Wed, 25 Nov 2026 10:07:35 +0100",
-        "summary": ""
-      }
-    ],
     "Omroep Flevoland": [
       {
         "title": "Flevoland - Schaatsbanen in Lelystad en Swifterbant open na koude vrijdagnacht, ook drukte op Oostvaardersplassen",
@@ -326,20 +300,6 @@
         "title": "Lelystad - Met theaterstuk en kaartspel hoopt de GGD jongeren en hun ouders in gesprek te brengen",
         "link": "https://www.omroepflevoland.nl/nieuws/531852/met-theaterstuk-en-kaartspel-hoopt-de-ggd-jongeren-en-hun-ouders-in-gesprek-te-brengen",
         "published": "Thu, 19 Nov 2026 07:13:00 GMT+0200",
-        "summary": ""
-      }
-    ],
-    "Nu.nl": [
-      {
-        "title": "Bestuurders van lijnbus en vrachtwagen aangehouden na ongeluk in Lelystad",
-        "link": "https://www.nu.nl/binnenland/6417752/bestuurders-van-lijnbus-en-vrachtwagen-aangehouden-na-ongeluk-in-lelystad.html",
-        "published": "Wed, 25 Nov 2026 14:36:10 +0100",
-        "summary": ""
-      },
-      {
-        "title": "Meerdere zwaargewonden door botsing tussen vrachtwagen en lijnbus in Lelystad",
-        "link": "https://www.nu.nl/binnenland/6417710/meerdere-zwaargewonden-door-botsing-tussen-vrachtwagen-en-lijnbus-in-lelystad.html",
-        "published": "Wed, 25 Nov 2026 09:12:00 +0100",
         "summary": ""
       }
     ],
@@ -645,6 +605,32 @@
         "summary": ""
       }
     ],
+    "NOS": [
+      {
+        "title": "Meer ruimte voor dronevliegers, regels rond vijf luchthavens versoepeld",
+        "link": "https://nos.nl/l/2641257",
+        "published": "Fri, 27 Nov 2026 15:16:21 +0100",
+        "summary": ""
+      },
+      {
+        "title": "Podcast De Monarchie: waarom zijn er zo weinig vrouwen commissaris van de Koning?",
+        "link": "https://nos.nl/l/2640989",
+        "published": "Wed, 25 Nov 2026 16:30:02 +0100",
+        "summary": ""
+      },
+      {
+        "title": "Gewonden bij botsing tussen bus en vrachtwagen bij Lelystad",
+        "link": "https://nos.nl/l/2640944",
+        "published": "Wed, 25 Nov 2026 10:26:03 +0100",
+        "summary": ""
+      },
+      {
+        "title": "Lijnbus wordt opengereten door vrachtwagen met heipalen, meerdere gewonden",
+        "link": "https://nos.nl/l/2640937",
+        "published": "Wed, 25 Nov 2026 10:07:35 +0100",
+        "summary": ""
+      }
+    ],
     "De Stentor": [
       {
         "title": "7900 corporatiewoningen in Lelystad slecht geïsoleerd",
@@ -944,6 +930,20 @@
         "title": "Repareren, ruilen en hergebruiken: Lelystad viert de Nationale Klimaatweek",
         "link": "https://www.destentor.nl/lelystad/repareren-ruilen-en-hergebruiken-lelystad-viert-de-nationale-klimaatweek~a526d678/",
         "published": "Wed, 04 Nov 2026 16:28:00 GMT",
+        "summary": ""
+      }
+    ],
+    "Nu.nl": [
+      {
+        "title": "Bestuurders van lijnbus en vrachtwagen aangehouden na ongeluk in Lelystad",
+        "link": "https://www.nu.nl/binnenland/6417752/bestuurders-van-lijnbus-en-vrachtwagen-aangehouden-na-ongeluk-in-lelystad.html",
+        "published": "Wed, 25 Nov 2026 14:36:10 +0100",
+        "summary": ""
+      },
+      {
+        "title": "Meerdere zwaargewonden door botsing tussen vrachtwagen en lijnbus in Lelystad",
+        "link": "https://www.nu.nl/binnenland/6417710/meerdere-zwaargewonden-door-botsing-tussen-vrachtwagen-en-lijnbus-in-lelystad.html",
+        "published": "Wed, 25 Nov 2026 09:12:00 +0100",
         "summary": ""
       }
     ]

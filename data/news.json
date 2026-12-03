@@ -1,6 +1,8 @@
 {
-  "updated": "2026-12-03T14:07:32.585858+00:00",
+  "updated": "2026-12-03T15:07:29.750396+00:00",
   "sources": {
+    "NOS": [],
+    "Nu.nl": [],
     "Radio Lelystad": [
       {
         "title": "Te arm voor boodschappen, niet arm genoeg voor de voedselbank",
@@ -906,8 +908,6 @@
         "published": "Mon, 09 Nov 2026 11:09:00 GMT",
         "summary": ""
       }
-    ],
-    "NOS": [],
-    "Nu.nl": []
+    ]
   }
 }

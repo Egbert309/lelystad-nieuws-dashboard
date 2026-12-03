@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-03T05:07:37.470681+00:00",
+  "updated": "2026-12-03T06:07:30.694744+00:00",
   "sources": {
     "Omroep Flevoland": [
+      {
+        "title": "Flevoland - Commissaris: vliegveld-advertenties wilden verkiezingen niet beïnvloeden",
+        "link": "https://www.omroepflevoland.nl/nieuws/533677/commissaris:-vliegveld-advertenties-wilden-verkiezingen-niet-beinvloeden",
+        "published": "Thu, 03 Dec 2026 07:33:00 GMT+0200",
+        "summary": ""
+      },
       {
         "title": "Flevoland - Nieuwsoverzicht 02/12 | Eerst onderuit, daarna aangereden door politie • Kan Suburbia nog gered worden?",
         "link": "https://www.omroepflevoland.nl/nieuws/533638/nieuwsoverzicht-0212-or-eerst-onderuit-daarna-aangereden-door-politie-*-kan-suburbia-nog-gered-worden",
@@ -295,16 +301,8 @@
         "link": "https://www.omroepflevoland.nl/nieuws/532023/'geen-enkel-kind-mag-buitenspel-staan'-studenten-helpen-sinterklaasfeest-mogelijk-maken",
         "published": "Sat, 21 Nov 2026 15:21:31 GMT+0200",
         "summary": ""
-      },
-      {
-        "title": "Urk - Starterslening Urk gaat licht omlaag, nodig om meer inwoners te helpen",
-        "link": "https://www.omroepflevoland.nl/nieuws/531831/starterslening-urk-gaat-licht-omlaag-nodig-om-meer-inwoners-te-helpen",
-        "published": "Sat, 21 Nov 2026 13:12:00 GMT+0200",
-        "summary": ""
       }
     ],
-    "Nu.nl": [],
-    "NOS": [],
     "De Stentor": [
       {
         "title": "Lelystad slaat eerste paal voor nieuwbouw van sportcomplex De Rietlanden",
@@ -607,6 +605,7 @@
         "summary": ""
       }
     ],
+    "Nu.nl": [],
     "Radio Lelystad": [
       {
         "title": "Maurice de Hond krijgt 3 mnd voorwaardelijk, opnieuw voor smaad in Deventer moordzaak",
@@ -908,6 +907,7 @@
         "published": "maandag 16 november 2026",
         "summary": ""
       }
-    ]
+    ],
+    "NOS": []
   }
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T00:07:29.178168+00:00",
+  "updated": "2026-12-03T01:07:29.733351+00:00",
   "sources": {
     "De Stentor": [
       {
@@ -303,6 +303,7 @@
         "summary": ""
       }
     ],
+    "Nu.nl": [],
     "Radio Lelystad": [
       {
         "title": "Maurice de Hond krijgt 3 mnd voorwaardelijk, opnieuw voor smaad in Deventer moordzaak",
@@ -605,8 +606,6 @@
         "summary": ""
       }
     ],
-    "NOS": [],
-    "Nu.nl": [],
     "Omroep Flevoland": [
       {
         "title": "Flevoland - Nieuwsoverzicht 02/12 | Eerst onderuit, daarna aangereden door politie • Kan Suburbia nog gered worden?",
@@ -908,6 +907,7 @@
         "published": "Sat, 21 Nov 2026 13:12:00 GMT+0200",
         "summary": ""
       }
-    ]
+    ],
+    "NOS": []
   }
 }

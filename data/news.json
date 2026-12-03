@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T21:07:41.771982+00:00",
+  "updated": "2026-12-03T22:07:31.731695+00:00",
   "sources": {
     "De Stentor": [
       {
@@ -303,7 +303,6 @@
         "summary": ""
       }
     ],
-    "Nu.nl": [],
     "Radio Lelystad": [
       {
         "title": "Lelystad On Ice is geopend: maand lang schaatsplezier in het Stadshart",
@@ -606,6 +605,8 @@
         "summary": ""
       }
     ],
+    "Nu.nl": [],
+    "NOS": [],
     "Omroep Flevoland": [
       {
         "title": "Flevoland - Nieuwsoverzicht 03/12 | Is woningbouw op kasteelterrein wel een goed plan?  •   Ravage op weg: vrachtwagen met bieten gekanteld",
@@ -907,7 +908,6 @@
         "published": "Mon, 23 Nov 2026 21:22:00 GMT+0200",
         "summary": ""
       }
-    ],
-    "NOS": []
+    ]
   }
 }

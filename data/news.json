@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T16:07:34.158240+00:00",
+  "updated": "2026-12-04T17:07:47.787976+00:00",
   "sources": {
     "Nu.nl": [],
     "De Stentor": [
@@ -304,7 +304,6 @@
         "summary": ""
       }
     ],
-    "NOS": [],
     "Radio Lelystad": [
       {
         "title": "PVV wil verder nadenken over stadsverwarming nu de tarieven stijgen",
@@ -609,6 +608,18 @@
     ],
     "Omroep Flevoland": [
       {
+        "title": "Flevoland - Nieuwsoverzicht 04/12 | Stadsverwarming fors duurder • Urk veiligheidsrisicogebied tijdens Sinterklaasavond",
+        "link": "https://www.omroepflevoland.nl/nieuws/533884/nieuwsoverzicht-0412-or-stadsverwarming-fors-duurder-*-urk-veiligheidsrisicogebied-tijdens-sinterklaasavond",
+        "published": "Fri, 04 Dec 2026 18:45:00 GMT+0200",
+        "summary": ""
+      },
+      {
+        "title": "Flevoland - Almeerders vrezen hogere kosten stadsverwarming: 'Kies ik voor warmte of iets anders?'",
+        "link": "https://www.omroepflevoland.nl/nieuws/533942/almeerders-vrezen-hogere-kosten-stadsverwarming:-'kies-ik-voor-warmte-of-iets-anders'",
+        "published": "Fri, 04 Dec 2026 18:27:19 GMT+0200",
+        "summary": ""
+      },
+      {
         "title": "Lelystad - Tweehonderd extra Lelystadse kinderen kunnen dankzij subsidie gaan sporten: ‘Iedereen moet mee kunnen doen’",
         "link": "https://www.omroepflevoland.nl/nieuws/533749/tweehonderd-extra-lelystadse-kinderen-kunnen-dankzij-subsidie-gaan-sporten:-'iedereen-moet-mee-kunnen-doen'",
         "published": "Fri, 04 Dec 2026 07:00:00 GMT+0200",
@@ -895,19 +906,8 @@
         "link": "https://www.omroepflevoland.nl/nieuws/532638/kopstukken-kempenaar-groep-horen-12-jaar-cel-eisen-voor-reeks-misdrijven",
         "published": "Tue, 24 Nov 2026 21:11:24 GMT+0200",
         "summary": ""
-      },
-      {
-        "title": "Emmeloord - Project Knarrenhof Emmeloord vordert gestaag nu de helft van 24 geplande woningen inmiddels is vergeven",
-        "link": "https://www.omroepflevoland.nl/nieuws/532532/project-knarrenhof-emmeloord-vordert-gestaag-nu-de-helft-van-24-geplande-woningen-inmiddels-is-vergeven",
-        "published": "Tue, 24 Nov 2026 08:10:00 GMT+0200",
-        "summary": ""
-      },
-      {
-        "title": "Flevoland - Stijgende prijzen drijven Flevolandse shoppers naar kringloop voor sinterklaascadeaus",
-        "link": "https://www.omroepflevoland.nl/nieuws/532232/stijgende-prijzen-drijven-flevolandse-shoppers-naar-kringloop-voor-sinterklaascadeaus",
-        "published": "Tue, 24 Nov 2026 06:55:00 GMT+0200",
-        "summary": ""
       }
-    ]
+    ],
+    "NOS": []
   }
 }

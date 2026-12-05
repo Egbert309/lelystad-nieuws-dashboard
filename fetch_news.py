@@ -6,6 +6,7 @@ Bronnen:
   - Radio Lelystad  (web scraper – geen RSS beschikbaar)
   - Omroep Flevoland (RSS)
   - De Stentor      (RSS)
+  - Flevopost       (RSS, Lelystad-feed)
   - Nu.nl           (RSS)
   - NOS             (RSS)
 """
@@ -26,6 +27,7 @@ from zoneinfo import ZoneInfo
 RSS_FEEDS = {
     "Omroep Flevoland": "https://www.omroepflevoland.nl/RSS",
     "De Stentor":        "https://www.destentor.nl/lelystad/rss.xml",
+    "Flevopost":         "https://www.flevopost.nl/lelystad/rss/",
     "Nu.nl":             "https://www.nu.nl/rss/Algemeen",
 }
 
@@ -98,7 +100,7 @@ _HTML_TAGS_RE = re.compile(r"<[^>]+>")
 # ---------------------------------------------------------------------------
 # Artikelsleutel
 #
-# Omroep Flevoland en De Stentor passen bij een gewijzigde kop ook de slug in de
+# Omroep Flevoland en De Stentor (en mogelijk Flevopost) passen bij een gewijzigde kop ook de slug in de
 # URL aan; het artikel-id blijft gelijk. Ontdubbelen gebeurt daarom op dit id
 # (overige bronnen: de link zonder slash aan het eind).
 # ---------------------------------------------------------------------------
@@ -106,6 +108,7 @@ _HTML_TAGS_RE = re.compile(r"<[^>]+>")
 _SLEUTEL_PATRONEN = [
     ("omroepflevoland", re.compile(r"omroepflevoland\.nl/nieuws/(\d+)")),
     ("destentor",       re.compile(r"destentor\.nl/.*~(a[0-9a-f]+)")),
+    ("flevopost",       re.compile(r"flevopost\.nl/.*/(\d+)\.html")),
 ]
 
 

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T17:07:19.326136+00:00",
+  "updated": "2026-12-05T18:07:31.331079+00:00",
   "sources": {
     "Radio Lelystad": [
       {
@@ -303,6 +303,7 @@
         "summary": ""
       }
     ],
+    "Nu.nl": [],
     "De Stentor": [
       {
         "title": "Defecte bovenleiding zorgde lange tijd voor problemen op het spoor tussen Almere en Lelystad",
@@ -907,7 +908,6 @@
         "published": "Wed, 25 Nov 2026 09:25:05 GMT+0200",
         "summary": ""
       }
-    ],
-    "Nu.nl": []
+    ]
   }
 }

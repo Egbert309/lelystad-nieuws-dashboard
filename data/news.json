@@ -1,10 +1,23 @@
 {
-  "updated": "2026-12-07T09:07:35.097543+00:00",
+  "updated": "2026-12-07T10:07:25.049057+00:00",
   "sources": {
+    "Nu.nl": [],
     "Omroep Flevoland": [
       {
-        "title": "Flevoland - File op de A6 en N302 door ongeval en dichte mist, vertraging rond Almere",
-        "link": "https://www.omroepflevoland.nl/nieuws/534299/file-op-de-a6-en-n302-door-ongeval-en-dichte-mist-vertraging-rond-almere",
+        "title": "Lelystad - Explosief afgegaan bij woning in Lelystad",
+        "link": "https://www.omroepflevoland.nl/nieuws/534310/explosief-afgegaan-bij-woning-in-lelystad",
+        "published": "Mon, 07 Dec 2026 11:55:20 GMT+0200",
+        "summary": ""
+      },
+      {
+        "title": "Flevoland - Weekweerbericht: Rust maakt plaats voor wind en regen",
+        "link": "https://www.omroepflevoland.nl/nieuws/534301/weekweerbericht:-rust-maakt-plaats-voor-wind-en-regen",
+        "published": "Mon, 07 Dec 2026 11:29:50 GMT+0200",
+        "summary": ""
+      },
+      {
+        "title": "Flevoland - Mist zorgde voor vertragingen in de ochtendspits",
+        "link": "https://www.omroepflevoland.nl/nieuws/534299/mist-zorgde-voor-vertragingen-in-de-ochtendspits",
         "published": "Mon, 07 Dec 2026 09:33:45 GMT+0200",
         "summary": ""
       },
@@ -289,21 +302,8 @@
         "link": "https://www.omroepflevoland.nl/nieuws/532759/jong-stel-moet-huurwoning-in-lelystad-verlaten-maar-rechter-tikt-ook-verhuurster-(70)-op-vingers",
         "published": "Wed, 25 Nov 2026 21:22:00 GMT+0200",
         "summary": ""
-      },
-      {
-        "title": "Flevoland - Nieuwsoverzicht 25/11 | Kinderen gewond bij busongeluk • Theatergroep Suburbia stopt",
-        "link": "https://www.omroepflevoland.nl/nieuws/532728/nieuwsoverzicht-2511-or-kinderen-gewond-bij-busongeluk-*-theatergroep-suburbia-stopt",
-        "published": "Wed, 25 Nov 2026 19:51:00 GMT+0200",
-        "summary": ""
-      },
-      {
-        "title": "Flevoland - Gemeenteraad Lelystad neemt nog geen besluit over eeuwigdurende grafrust",
-        "link": "https://www.omroepflevoland.nl/nieuws/532651/gemeenteraad-lelystad-neemt-nog-geen-besluit-over-eeuwigdurende-grafrust",
-        "published": "Wed, 25 Nov 2026 16:53:26 GMT+0200",
-        "summary": ""
       }
     ],
-    "NOS": [],
     "De Stentor": [
       {
         "title": "Heb jij Winkey, Grey of Jajko gezien? Deze vier huisdieren worden in Lelystad vermist",
@@ -606,7 +606,7 @@
         "summary": ""
       }
     ],
-    "Nu.nl": [],
+    "NOS": [],
     "Radio Lelystad": [
       {
         "title": "Batavia weet opnieuw niet te winnen",

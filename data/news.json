@@ -1,14 +1,6 @@
 {
-  "updated": "2026-12-08T01:07:26.225987+00:00",
+  "updated": "2026-12-08T02:07:20.302216+00:00",
   "sources": {
-    "NOS": [
-      {
-        "title": "Friesland wil vervanging bruggen Afsluitdijk overnemen: 'Laat ons het maar doen'",
-        "link": "https://nos.nl/l/2642735",
-        "published": "Mon, 7 Dec 2026 14:26:37 +0100",
-        "summary": ""
-      }
-    ],
     "Radio Lelystad": [
       {
         "title": "Voorverkoop voor Lowlands begint zaterdag al; prijs niet omhoog gegaan",
@@ -308,6 +300,14 @@
         "title": "Politie vindt opnieuw vuurwerk in woning na anonieme tip - en waarschuwt",
         "link": "https://radiolelystad.nl/politie-vindt-opnieuw-vuurwerk-in-woning-na-tips-en-waarschuwt",
         "published": "vrijdag 20 november 2026",
+        "summary": ""
+      }
+    ],
+    "NOS": [
+      {
+        "title": "Friesland wil vervanging bruggen Afsluitdijk overnemen: 'Laat ons het maar doen'",
+        "link": "https://nos.nl/l/2642735",
+        "published": "Mon, 7 Dec 2026 14:26:37 +0100",
         "summary": ""
       }
     ],
@@ -613,6 +613,7 @@
         "summary": ""
       }
     ],
+    "Nu.nl": [],
     "Flevopost": [
       {
         "title": "Lelystad op schema met taakstelling voor het huisvesten van statushouders dit jaar",
@@ -1012,7 +1013,6 @@
         "published": "Fri, 13 Nov 2026 05:30:00 GMT",
         "summary": ""
       }
-    ],
-    "Nu.nl": []
+    ]
   }
 }

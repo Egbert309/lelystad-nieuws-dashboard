@@ -1,421 +1,6 @@
 {
-  "updated": "2026-12-08T22:07:23.919085+00:00",
+  "updated": "2026-12-08T23:07:25.768080+00:00",
   "sources": {
-    "Omroep Flevoland": [
-      {
-        "title": "Flevoland - Nieuwsoverzicht 08/12 | Aanhouding na schietpartij • Schapen omgekomen bij brand",
-        "link": "https://www.omroepflevoland.nl/nieuws/534517/nieuwsoverzicht-0812-or-aanhouding-na-schietpartij-*-schapen-omgekomen-bij-brand",
-        "published": "Tue, 08 Dec 2026 19:51:00 GMT+0200",
-        "summary": ""
-      },
-      {
-        "title": "Biddinghuizen - Eerste namen Lowlands bekend, ticketprijs blijft gelijk",
-        "link": "https://www.omroepflevoland.nl/nieuws/534396/eerste-namen-lowlands-bekend-ticketprijs-blijft-gelijk",
-        "published": "Tue, 08 Dec 2026 09:21:00 GMT+0200",
-        "summary": ""
-      },
-      {
-        "title": "Lelystad - Gevlucht voor huiselijk geweld, nu op ijskoude boot: 'Ik voel me nergens veilig'",
-        "link": "https://www.omroepflevoland.nl/nieuws/534379/gevlucht-voor-huiselijk-geweld-nu-op-ijskoude-boot:-'ik-voel-me-nergens-veilig'",
-        "published": "Tue, 08 Dec 2026 07:11:00 GMT+0200",
-        "summary": ""
-      },
-      {
-        "title": "Lelystad - Kaarslicht en saamhorigheid bij Chanoeka in centrum Lelystad",
-        "link": "https://www.omroepflevoland.nl/nieuws/534381/kaarslicht-en-saamhorigheid-bij-chanoeka-in-centrum-lelystad",
-        "published": "Tue, 08 Dec 2026 07:01:00 GMT+0200",
-        "summary": ""
-      },
-      {
-        "title": "Lelystad - Testbericht NL-Alert verraadt telefoons in de klas",
-        "link": "https://www.omroepflevoland.nl/nieuws/534374/testbericht-nl-alert-verraadt-telefoons-in-de-klas",
-        "published": "Mon, 07 Dec 2026 21:01:42 GMT+0200",
-        "summary": ""
-      },
-      {
-        "title": "Flevoland - Nieuwsoverzicht 07/12 | 'Politie-inzet Urk was noodzakelijk' • Schietpartij Almere",
-        "link": "https://www.omroepflevoland.nl/nieuws/534389/nieuwsoverzicht-0712-or-'politie-inzet-urk-was-noodzakelijk'-*-schietpartij-almere",
-        "published": "Mon, 07 Dec 2026 19:45:00 GMT+0200",
-        "summary": ""
-      },
-      {
-        "title": "Lelystad - Taakstraf voor bestuurder die vriendin achterliet na ongeluk: 'We gaan loesoe'",
-        "link": "https://www.omroepflevoland.nl/nieuws/534361/taakstraf-voor-bestuurder-die-vriendin-achterliet-na-ongeluk:-'we-gaan-loesoe'",
-        "published": "Mon, 07 Dec 2026 17:33:33 GMT+0200",
-        "summary": ""
-      },
-      {
-        "title": "Bant - Werkzaamheden A6 tussen Bant en Lemmer liggen stil tot eind december",
-        "link": "https://www.omroepflevoland.nl/nieuws/534312/werkzaamheden-a6-tussen-bant-en-lemmer-liggen-stil-tot-eind-december",
-        "published": "Mon, 07 Dec 2026 13:46:17 GMT+0200",
-        "summary": ""
-      },
-      {
-        "title": "Lelystad - Explosief afgegaan bij woning in Lelystad",
-        "link": "https://www.omroepflevoland.nl/nieuws/534310/explosief-afgegaan-bij-woning-in-lelystad",
-        "published": "Mon, 07 Dec 2026 11:55:20 GMT+0200",
-        "summary": ""
-      },
-      {
-        "title": "Flevoland - Weekweerbericht: Rust maakt plaats voor wind en regen",
-        "link": "https://www.omroepflevoland.nl/nieuws/534301/weekweerbericht:-rust-maakt-plaats-voor-wind-en-regen",
-        "published": "Mon, 07 Dec 2026 11:29:50 GMT+0200",
-        "summary": ""
-      },
-      {
-        "title": "Flevoland - Mist zorgde voor vertragingen in de ochtendspits",
-        "link": "https://www.omroepflevoland.nl/nieuws/534299/mist-zorgde-voor-vertragingen-in-de-ochtendspits",
-        "published": "Mon, 07 Dec 2026 09:33:45 GMT+0200",
-        "summary": ""
-      },
-      {
-        "title": "Lelystad - Bakactie voor zeldzame vorm van borstkanker gaat dit jaar niet door, bakker krijgt zelf kanker",
-        "link": "https://www.omroepflevoland.nl/nieuws/532499/bakactie-voor-zeldzame-vorm-van-borstkanker-gaat-dit-jaar-niet-door-bakker-krijgt-zelf-kanker",
-        "published": "Mon, 07 Dec 2026 07:00:00 GMT+0200",
-        "summary": ""
-      },
-      {
-        "title": "Lelystad - Steekincident in woning Grietenij Lelystad, politie houdt verdachte aan",
-        "link": "https://www.omroepflevoland.nl/nieuws/534280/steekincident-in-woning-grietenij-lelystad-politie-houdt-verdachte-aan",
-        "published": "Sun, 06 Dec 2026 23:37:12 GMT+0200",
-        "summary": ""
-      },
-      {
-        "title": "Lelystad - IJsbaan moet meer leven in stadshart Lelystad brengen",
-        "link": "https://www.omroepflevoland.nl/nieuws/534087/ijsbaan-moet-meer-leven-in-stadshart-lelystad-brengen",
-        "published": "Sat, 05 Dec 2026 18:08:07 GMT+0200",
-        "summary": ""
-      },
-      {
-        "title": "Lelystad - Glazen kas in hartje Lelystad biedt ruimte voor rouw én mooie herinneringen",
-        "link": "https://www.omroepflevoland.nl/nieuws/534049/glazen-kas-in-hartje-lelystad-biedt-ruimte-voor-rouw-en-mooie-herinneringen",
-        "published": "Sat, 05 Dec 2026 13:53:45 GMT+0200",
-        "summary": ""
-      },
-      {
-        "title": "Flevoland - Nieuwsoverzicht 04/12 | Stadsverwarming fors duurder • Urk veiligheidsrisicogebied tijdens Sinterklaasavond",
-        "link": "https://www.omroepflevoland.nl/nieuws/533884/nieuwsoverzicht-0412-or-stadsverwarming-fors-duurder-*-urk-veiligheidsrisicogebied-tijdens-sinterklaasavond",
-        "published": "Fri, 04 Dec 2026 18:45:00 GMT+0200",
-        "summary": ""
-      },
-      {
-        "title": "Flevoland - Almeerders vrezen hogere kosten stadsverwarming: 'Kies ik voor warmte of iets anders?'",
-        "link": "https://www.omroepflevoland.nl/nieuws/533942/almeerders-vrezen-hogere-kosten-stadsverwarming:-'kies-ik-voor-warmte-of-iets-anders'",
-        "published": "Fri, 04 Dec 2026 18:27:19 GMT+0200",
-        "summary": ""
-      },
-      {
-        "title": "Lelystad - Tweehonderd extra Lelystadse kinderen kunnen dankzij subsidie gaan sporten: ‘Iedereen moet mee kunnen doen’",
-        "link": "https://www.omroepflevoland.nl/nieuws/533749/tweehonderd-extra-lelystadse-kinderen-kunnen-dankzij-subsidie-gaan-sporten:-'iedereen-moet-mee-kunnen-doen'",
-        "published": "Fri, 04 Dec 2026 07:00:00 GMT+0200",
-        "summary": ""
-      },
-      {
-        "title": "Flevoland - Nieuwsoverzicht 03/12 | Is woningbouw op kasteelterrein wel een goed plan? • Ravage op weg: vrachtwagen met bieten gekanteld",
-        "link": "https://www.omroepflevoland.nl/nieuws/533734/nieuwsoverzicht-0312-or-is-woningbouw-op-kasteelterrein-wel-een-goed-plan-*-ravage-op-weg:-vrachtwagen-met-bieten-gekanteld",
-        "published": "Thu, 03 Dec 2026 19:30:00 GMT+0200",
-        "summary": ""
-      },
-      {
-        "title": "Lelystad - Tijdelijke noodbrug bij Houtribcomplex lijkt haalbaar, beperking voor zwaar verkeer kan dan drie jaar verkort worden",
-        "link": "https://www.omroepflevoland.nl/nieuws/533766/tijdelijke-noodbrug-bij-houtribcomplex-lijkt-haalbaar-beperking-voor-zwaar-verkeer-kan-dan-drie-jaar-verkort-worden",
-        "published": "Thu, 03 Dec 2026 15:49:54 GMT+0200",
-        "summary": ""
-      },
-      {
-        "title": "Flevoland - Flevoland onder tijdsdruk om nieuw contract busvervoer te regelen",
-        "link": "https://www.omroepflevoland.nl/nieuws/533654/flevoland-onder-tijdsdruk-om-nieuw-contract-busvervoer-te-regelen",
-        "published": "Thu, 03 Dec 2026 08:40:00 GMT+0200",
-        "summary": ""
-      },
-      {
-        "title": "Flevoland - Commissaris: vliegveld-advertenties niet bedoeld om verkiezingen te beïnvloeden",
-        "link": "https://www.omroepflevoland.nl/nieuws/533677/commissaris:-vliegveld-advertenties-niet-bedoeld-om-verkiezingen-te-beinvloeden",
-        "published": "Thu, 03 Dec 2026 07:33:00 GMT+0200",
-        "summary": ""
-      },
-      {
-        "title": "Flevoland - Nieuwsoverzicht 02/12 | Eerst onderuit, daarna aangereden door politie • Kan Suburbia nog gered worden?",
-        "link": "https://www.omroepflevoland.nl/nieuws/533638/nieuwsoverzicht-0212-or-eerst-onderuit-daarna-aangereden-door-politie-*-kan-suburbia-nog-gered-worden",
-        "published": "Wed, 02 Dec 2026 19:01:00 GMT+0200",
-        "summary": ""
-      },
-      {
-        "title": "Lelystad - Maurice de Hond veroordeeld tot voorwaardelijke celstraf van drie maanden voor smaad",
-        "link": "https://www.omroepflevoland.nl/nieuws/533639/maurice-de-hond-veroordeeld-tot-voorwaardelijke-celstraf-van-drie-maanden-voor-smaad",
-        "published": "Wed, 02 Dec 2026 15:22:00 GMT+0200",
-        "summary": ""
-      },
-      {
-        "title": "Flevoland - Flevoland krijgt extra intercity's, ook tijdelijk meer OV-fietsen in Almere",
-        "link": "https://www.omroepflevoland.nl/nieuws/532856/flevoland-krijgt-extra-intercity's-ook-tijdelijk-meer-ov-fietsen-in-almere",
-        "published": "Wed, 02 Dec 2026 14:33:00 GMT+0200",
-        "summary": ""
-      },
-      {
-        "title": "Lelystad - Steigers bij Hollandse Hout worden voorlopig niet weggehaald, afspraak met omwonenden niet nagekomen",
-        "link": "https://www.omroepflevoland.nl/nieuws/533572/steigers-bij-hollandse-hout-worden-voorlopig-niet-weggehaald-afspraak-met-omwonenden-niet-nagekomen",
-        "published": "Wed, 02 Dec 2026 13:37:00 GMT+0200",
-        "summary": ""
-      },
-      {
-        "title": "Flevoland - Vogelweg dag dicht voor spoedreparatie aan het asfalt",
-        "link": "https://www.omroepflevoland.nl/nieuws/533607/vogelweg-dag-dicht-voor-spoedreparatie-aan-het-asfalt",
-        "published": "Wed, 02 Dec 2026 11:54:30 GMT+0200",
-        "summary": ""
-      },
-      {
-        "title": "Lelystad - Extra geld voor Stadshart verdeelt gemeenteraad",
-        "link": "https://www.omroepflevoland.nl/nieuws/533573/extra-geld-voor-stadshart-verdeelt-gemeenteraad",
-        "published": "Wed, 02 Dec 2026 10:55:22 GMT+0200",
-        "summary": ""
-      },
-      {
-        "title": "Lelystad - Ontbreken zorg kinderen Careforyou zit wethouder niet lekker",
-        "link": "https://www.omroepflevoland.nl/nieuws/533568/ontbreken-zorg-kinderen-careforyou-zit-wethouder-niet-lekker",
-        "published": "Wed, 02 Dec 2026 07:55:00 GMT+0200",
-        "summary": ""
-      },
-      {
-        "title": "Lelystad - Gemeente Lelystad ziet veranderingen bij station als vooruitgang, inwoners niet",
-        "link": "https://www.omroepflevoland.nl/nieuws/533567/gemeente-lelystad-ziet-veranderingen-bij-station-als-vooruitgang-inwoners-niet",
-        "published": "Wed, 02 Dec 2026 07:00:00 GMT+0200",
-        "summary": ""
-      },
-      {
-        "title": "Lelystad - Advies: milieugevolgen en alternatieven datacenter Lelystad beter onderzoeken",
-        "link": "https://www.omroepflevoland.nl/nieuws/533483/advies:-milieugevolgen-en-alternatieven-datacenter-lelystad-beter-onderzoeken",
-        "published": "Tue, 01 Dec 2026 21:05:00 GMT+0200",
-        "summary": ""
-      },
-      {
-        "title": "Flevoland - Nieuwsoverzicht 01/12 | Zes jaar cel voor moordplan Syriër • Huis Pakistaanse christenen beschoten",
-        "link": "https://www.omroepflevoland.nl/nieuws/533373/nieuwsoverzicht-0112-or-zes-jaar-cel-voor-moordplan-syrier-*-huis-pakistaanse-christenen-beschoten",
-        "published": "Tue, 01 Dec 2026 19:45:00 GMT+0200",
-        "summary": ""
-      },
-      {
-        "title": "Lelystad - Ruim 200 woningen in Atolwijk worden opgeknapt",
-        "link": "https://www.omroepflevoland.nl/nieuws/533484/ruim-200-woningen-in-atolwijk-worden-opgeknapt",
-        "published": "Tue, 01 Dec 2026 18:44:10 GMT+0200",
-        "summary": ""
-      },
-      {
-        "title": "Flevoland - 'Jongeren uit NOP die in Dronten studeren, kopen brommer als alternatief voor falend busvervoer'",
-        "link": "https://www.omroepflevoland.nl/nieuws/533458/'jongeren-uit-nop-die-in-dronten-studeren-kopen-brommer-als-alternatief-voor-falend-busvervoer'",
-        "published": "Tue, 01 Dec 2026 15:12:53 GMT+0200",
-        "summary": ""
-      },
-      {
-        "title": "Lelystad - Auto vliegt uit de bocht: onduidelijk wie achter het stuur zat, inzittenden moeten blazen",
-        "link": "https://www.omroepflevoland.nl/nieuws/533475/auto-vliegt-uit-de-bocht:-onduidelijk-wie-achter-het-stuur-zat-inzittenden-moeten-blazen",
-        "published": "Tue, 01 Dec 2026 14:35:55 GMT+0200",
-        "summary": ""
-      },
-      {
-        "title": "Lelystad - Provincie gedoogt illegaal luchtfilter van asfaltcentrale, 'In belang van omwonenden'",
-        "link": "https://www.omroepflevoland.nl/nieuws/533456/provincie-gedoogt-illegaal-luchtfilter-van-asfaltcentrale-'in-belang-van-omwonenden'",
-        "published": "Tue, 01 Dec 2026 12:56:30 GMT+0200",
-        "summary": ""
-      },
-      {
-        "title": "Flevoland - Dronten en Noordoostpolder trekken zwaarste last in Flevolandse asielopvang",
-        "link": "https://www.omroepflevoland.nl/nieuws/533464/dronten-en-noordoostpolder-trekken-zwaarste-last-in-flevolandse-asielopvang",
-        "published": "Tue, 01 Dec 2026 12:45:53 GMT+0200",
-        "summary": ""
-      },
-      {
-        "title": "Flevoland - Klein beetje extra stroom beschikbaar voor Flevoland, vooral voor projecten met maatschappelijke prioriteit",
-        "link": "https://www.omroepflevoland.nl/nieuws/533343/klein-beetje-extra-stroom-beschikbaar-voor-flevoland-vooral-voor-projecten-met-maatschappelijke-prioriteit",
-        "published": "Mon, 30 Nov 2026 14:10:09 GMT+0200",
-        "summary": ""
-      },
-      {
-        "title": "Flevoland - Weekweerbericht: Meteorologische winter start zacht en overwegend droog",
-        "link": "https://www.omroepflevoland.nl/nieuws/533333/weekweerbericht:-meteorologische-winter-start-zacht-en-overwegend-droog",
-        "published": "Mon, 30 Nov 2026 11:40:24 GMT+0200",
-        "summary": ""
-      },
-      {
-        "title": "Flevoland - Hinder verwacht in de ochtendspits voor treinreizigers tussen Flevoland en Amsterdam",
-        "link": "https://www.omroepflevoland.nl/nieuws/533268/hinder-verwacht-in-de-ochtendspits-voor-treinreizigers-tussen-flevoland-en-amsterdam",
-        "published": "Sun, 29 Nov 2026 19:21:37 GMT+0200",
-        "summary": ""
-      },
-      {
-        "title": "Lelystad - Nieuwbouw De Albatros in Lelystad later klaar dan eerder gepland: oplevering eind 2028",
-        "link": "https://www.omroepflevoland.nl/nieuws/533245/nieuwbouw-de-albatros-in-lelystad-later-klaar-dan-eerder-gepland:-oplevering-eind-2028",
-        "published": "Sun, 29 Nov 2026 16:57:00 GMT+0200",
-        "summary": ""
-      },
-      {
-        "title": "Flevoland - Schaatsbanen in Lelystad en Swifterbant open na koude vrijdagnacht, ook drukte op Oostvaardersplassen",
-        "link": "https://www.omroepflevoland.nl/nieuws/533117/schaatsbanen-in-lelystad-en-swifterbant-open-na-koude-vrijdagnacht-ook-drukte-op-oostvaardersplassen",
-        "published": "Sat, 28 Nov 2026 13:31:54 GMT+0200",
-        "summary": ""
-      },
-      {
-        "title": "Flevoland - ChristenUnie ziet crisis in streekvervoer als 'landelijk probleem'",
-        "link": "https://www.omroepflevoland.nl/nieuws/532987/christenunie-ziet-crisis-in-streekvervoer-als-'landelijk-probleem'",
-        "published": "Sat, 28 Nov 2026 10:00:00 GMT+0200",
-        "summary": ""
-      },
-      {
-        "title": "Flevoland - Nieuwsoverzicht 27/11 | Schaatskoorts is er, ijs nog (net) niet • Bijzondere onderscheiding voor moed bij schietpartij",
-        "link": "https://www.omroepflevoland.nl/nieuws/533015/nieuwsoverzicht-2711-or-schaatskoorts-is-er-ijs-nog-(net)-niet-*-bijzondere-onderscheiding-voor-moed-bij-schietpartij",
-        "published": "Fri, 27 Nov 2026 19:05:01 GMT+0200",
-        "summary": ""
-      },
-      {
-        "title": "Flevoland - Wereldwinkel Lelystad vraagt klanten juist méér te betalen op Black Friday",
-        "link": "https://www.omroepflevoland.nl/nieuws/533041/wereldwinkel-lelystad-vraagt-klanten-juist-meer-te-betalen-op-black-friday",
-        "published": "Fri, 27 Nov 2026 18:45:04 GMT+0200",
-        "summary": ""
-      },
-      {
-        "title": "Lelystad - Lelystadse betrokkenheid bij grote partij illegale sigaretten in Brabant",
-        "link": "https://www.omroepflevoland.nl/nieuws/533029/lelystadse-betrokkenheid-bij-grote-partij-illegale-sigaretten-in-brabant",
-        "published": "Fri, 27 Nov 2026 17:27:32 GMT+0200",
-        "summary": ""
-      },
-      {
-        "title": "Lelystad - Fietser gewond na botsing met auto in Lelystad",
-        "link": "https://www.omroepflevoland.nl/nieuws/533022/fietser-gewond-na-botsing-met-auto-in-lelystad",
-        "published": "Fri, 27 Nov 2026 17:14:14 GMT+0200",
-        "summary": ""
-      },
-      {
-        "title": "Flevoland - Schaatskoorts: nog weinig ijs op Flevolandse ijsbanen, zaterdag gloort hoop",
-        "link": "https://www.omroepflevoland.nl/nieuws/533013/schaatskoorts:-nog-weinig-ijs-op-flevolandse-ijsbanen-zaterdag-gloort-hoop",
-        "published": "Fri, 27 Nov 2026 16:55:29 GMT+0200",
-        "summary": ""
-      },
-      {
-        "title": "Lelystad - Vijf ton voor elektrische luchtvaart op Lelystad Airport: kansen of weggegooid geld?",
-        "link": "https://www.omroepflevoland.nl/nieuws/532970/vijf-ton-voor-elektrische-luchtvaart-op-lelystad-airport:-kansen-of-weggegooid-geld",
-        "published": "Fri, 27 Nov 2026 16:36:31 GMT+0200",
-        "summary": ""
-      },
-      {
-        "title": "Lelystad - Automobilist gewond bij botsing met vrachtwagen in Lelystad",
-        "link": "https://www.omroepflevoland.nl/nieuws/532943/automobilist-gewond-bij-botsing-met-vrachtwagen-in-lelystad",
-        "published": "Fri, 27 Nov 2026 07:54:52 GMT+0200",
-        "summary": ""
-      }
-    ],
-    "Flevopost": [
-      {
-        "title": "Levende kerststal en kinderspeurtocht tijdens Kerst in de Stad in Lelystad",
-        "link": "https://www.flevopost.nl/lelystad/levende-kerststal-en-kinderspeurtocht-tijdens-kerst-in-de-stad-in-lelystad/165708553.html",
-        "published": "Tue, 08 Dec 2026 14:20:00 GMT",
-        "summary": ""
-      },
-      {
-        "title": "Lelystad op schema met taakstelling voor het huisvesten van statushouders dit jaar",
-        "link": "https://www.flevopost.nl/lelystad/lelystad-op-schema-met-taakstelling-voor-het-huisvesten-van-statushouders-dit-jaar/165675243.html",
-        "published": "Mon, 07 Dec 2026 18:40:00 GMT",
-        "summary": ""
-      },
-      {
-        "title": "Gemeente Lelystad kijkt naar mogelijkheid vestiging kleine Ikea",
-        "link": "https://www.flevopost.nl/lelystad/gemeente-lelystad-kijkt-naar-mogelijkheid-vestiging-kleine-ikea/165673834.html",
-        "published": "Mon, 07 Dec 2026 16:51:00 GMT",
-        "summary": ""
-      },
-      {
-        "title": "Kerstmarkt op het strand: Toms Beach bij Bovenwater verandert in winters paradijs",
-        "link": "https://www.flevopost.nl/lelystad/kerstmarkt-op-het-strand-toms-beach-bij-bovenwater-verandert-in-winters-paradijs/165653120.html",
-        "published": "Mon, 07 Dec 2026 12:53:00 GMT",
-        "summary": ""
-      },
-      {
-        "title": "Kinderen uit Waterwijk kunnen Elsa ontmoeten bij winterfeest in Speeltuin Schateiland in Lelystad",
-        "link": "https://www.flevopost.nl/lelystad/kinderen-uit-waterwijk-kunnen-elsa-ontmoeten-bij-winterfeest-in-speeltuin-schateiland-in-lelystad/165335126.html",
-        "published": "Sun, 06 Dec 2026 14:00:00 GMT",
-        "summary": ""
-      },
-      {
-        "title": "Rouwen & Vieren-kas in Lelystad biedt dit jaar ook ruimte voor stil verdriet",
-        "link": "https://www.flevopost.nl/lelystad/rouwen-vieren-kas-in-lelystad-biedt-dit-jaar-ook-ruimte-voor-stil-verdriet/165480493.html",
-        "published": "Sat, 05 Dec 2026 08:48:00 GMT",
-        "summary": ""
-      },
-      {
-        "title": "Lelystad verhoogt subsidie Jeugdfonds Sport en Cultuur met 50.000 euro",
-        "link": "https://www.flevopost.nl/lelystad/lelystad-verhoogt-subsidie-jeugdfonds-sport-en-cultuur-met-50.000-euro/165538441.html",
-        "published": "Fri, 04 Dec 2026 18:48:00 GMT",
-        "summary": ""
-      },
-      {
-        "title": "Johan en Henk Kok krijgen Lelystad on Ice in paar maanden van idee tot ijsbaan",
-        "link": "https://www.flevopost.nl/lelystad/johan-en-henk-kok-krijgen-lelystad-on-ice-in-paar-maanden-van-idee-tot-ijsbaan/165421007.html",
-        "published": "Fri, 04 Dec 2026 15:45:00 GMT",
-        "summary": ""
-      },
-      {
-        "title": "Lichtjesparade tovert Stadshart Lelystad om tot kerstwalhalla met twaalf praalwagens en tachtig kerstkramen",
-        "link": "https://www.flevopost.nl/lelystad/lichtjesparade-tovert-stadshart-lelystad-om-tot-kerstwalhalla-met-twaalf-praalwagens-en-tachtig-kerstkramen/165161038.html",
-        "published": "Thu, 03 Dec 2026 18:22:00 GMT",
-        "summary": ""
-      },
-      {
-        "title": "Ambitie Stadshart Lelystad is hoog, maar hoeveel mag het kosten?",
-        "link": "https://www.flevopost.nl/lelystad/ambitie-stadshart-lelystad-is-hoog-maar-hoeveel-mag-het-kosten/165453791.html",
-        "published": "Thu, 03 Dec 2026 10:08:00 GMT",
-        "summary": ""
-      },
-      {
-        "title": "Maurice de Hond veroordeeld tot voorwaardelijke celstraf om smaad",
-        "link": "https://www.flevopost.nl/lelystad/maurice-de-hond-veroordeeld-tot-voorwaardelijke-celstraf-om-smaad/165455009.html",
-        "published": "Wed, 02 Dec 2026 16:54:00 GMT",
-        "summary": ""
-      },
-      {
-        "title": "Eerste paal geslagen: Lelystad breidt sportcomplex De Rietlanden fors uit met nieuwe zalen",
-        "link": "https://www.flevopost.nl/lelystad/eerste-paal-geslagen-lelystad-breidt-sportcomplex-de-rietlanden-fors-uit-met-nieuwe-zalen/165440945.html",
-        "published": "Wed, 02 Dec 2026 16:28:00 GMT",
-        "summary": ""
-      },
-      {
-        "title": "Verlegging deel Oostvaardersdijk cruciaal voor Meerdijkhaven: gemeente Lelystad en waterschap starten gezamenlijk onderzoek",
-        "link": "https://www.flevopost.nl/lelystad/verlegging-deel-oostvaardersdijk-cruciaal-voor-meerdijkhaven-gemeente-lelystad-en-waterschap-starten-gezamenlijk-onderzoek/165431027.html",
-        "published": "Wed, 02 Dec 2026 12:27:50 GMT",
-        "summary": ""
-      },
-      {
-        "title": "Herinneren centraal bij Wereldlichtjesdag: zesde herdenking overleden kinderen in Lelystad",
-        "link": "https://www.flevopost.nl/lelystad/herinneren-centraal-bij-wereldlichtjesdag-zesde-herdenking-overleden-kinderen-in-lelystad/165365955.html",
-        "published": "Wed, 02 Dec 2026 08:57:00 GMT",
-        "summary": ""
-      },
-      {
-        "title": "Even buiten kijken | Dieren en het weer",
-        "link": "https://www.flevopost.nl/lelystad/even-buiten-kijken-dieren-en-het-weer/165076210.html",
-        "published": "Wed, 02 Dec 2026 07:00:00 GMT",
-        "summary": ""
-      },
-      {
-        "title": "Column Kees Bakker | De afdingmentaliteit van de Lelystadse raad leidt naar de volgende bestuurlijke crisis",
-        "link": "https://www.flevopost.nl/lelystad/column-kees-bakker-de-afdingmentaliteit-van-de-lelystadse-raad-leidt-naar-de-volgende-bestuurlijke-crisis/165297273.html",
-        "published": "Tue, 01 Dec 2026 18:40:00 GMT",
-        "summary": ""
-      },
-      {
-        "title": "Flevoland scoort laag op aantal huisartsen per inwoner",
-        "link": "https://www.flevopost.nl/regio/flevoland-scoort-laag-op-aantal-huisartsen-per-inwoner/165200914.html",
-        "published": "Sun, 29 Nov 2026 13:00:00 GMT",
-        "summary": ""
-      }
-    ],
-    "Nu.nl": [],
-    "NOS": [
-      {
-        "title": "Friesland wil vervanging bruggen Afsluitdijk overnemen: 'Laat ons het maar doen'",
-        "link": "https://nos.nl/l/2642735",
-        "published": "Mon, 7 Dec 2026 14:26:37 +0100",
-        "summary": ""
-      }
-    ],
     "Radio Lelystad": [
       {
         "title": "Ook Lola Young en Robyn naar Lowlands, Festileaks voorspelt de programmaposter",
@@ -718,6 +303,119 @@
         "summary": ""
       }
     ],
+    "Nu.nl": [],
+    "Flevopost": [
+      {
+        "title": "Levende kerststal en kinderspeurtocht tijdens Kerst in de Stad in Lelystad",
+        "link": "https://www.flevopost.nl/lelystad/levende-kerststal-en-kinderspeurtocht-tijdens-kerst-in-de-stad-in-lelystad/165708553.html",
+        "published": "Tue, 08 Dec 2026 14:20:00 GMT",
+        "summary": ""
+      },
+      {
+        "title": "Lelystad op schema met taakstelling voor het huisvesten van statushouders dit jaar",
+        "link": "https://www.flevopost.nl/lelystad/lelystad-op-schema-met-taakstelling-voor-het-huisvesten-van-statushouders-dit-jaar/165675243.html",
+        "published": "Mon, 07 Dec 2026 18:40:00 GMT",
+        "summary": ""
+      },
+      {
+        "title": "Gemeente Lelystad kijkt naar mogelijkheid vestiging kleine Ikea",
+        "link": "https://www.flevopost.nl/lelystad/gemeente-lelystad-kijkt-naar-mogelijkheid-vestiging-kleine-ikea/165673834.html",
+        "published": "Mon, 07 Dec 2026 16:51:00 GMT",
+        "summary": ""
+      },
+      {
+        "title": "Kerstmarkt op het strand: Toms Beach bij Bovenwater verandert in winters paradijs",
+        "link": "https://www.flevopost.nl/lelystad/kerstmarkt-op-het-strand-toms-beach-bij-bovenwater-verandert-in-winters-paradijs/165653120.html",
+        "published": "Mon, 07 Dec 2026 12:53:00 GMT",
+        "summary": ""
+      },
+      {
+        "title": "Kinderen uit Waterwijk kunnen Elsa ontmoeten bij winterfeest in Speeltuin Schateiland in Lelystad",
+        "link": "https://www.flevopost.nl/lelystad/kinderen-uit-waterwijk-kunnen-elsa-ontmoeten-bij-winterfeest-in-speeltuin-schateiland-in-lelystad/165335126.html",
+        "published": "Sun, 06 Dec 2026 14:00:00 GMT",
+        "summary": ""
+      },
+      {
+        "title": "Rouwen & Vieren-kas in Lelystad biedt dit jaar ook ruimte voor stil verdriet",
+        "link": "https://www.flevopost.nl/lelystad/rouwen-vieren-kas-in-lelystad-biedt-dit-jaar-ook-ruimte-voor-stil-verdriet/165480493.html",
+        "published": "Sat, 05 Dec 2026 08:48:00 GMT",
+        "summary": ""
+      },
+      {
+        "title": "Lelystad verhoogt subsidie Jeugdfonds Sport en Cultuur met 50.000 euro",
+        "link": "https://www.flevopost.nl/lelystad/lelystad-verhoogt-subsidie-jeugdfonds-sport-en-cultuur-met-50.000-euro/165538441.html",
+        "published": "Fri, 04 Dec 2026 18:48:00 GMT",
+        "summary": ""
+      },
+      {
+        "title": "Johan en Henk Kok krijgen Lelystad on Ice in paar maanden van idee tot ijsbaan",
+        "link": "https://www.flevopost.nl/lelystad/johan-en-henk-kok-krijgen-lelystad-on-ice-in-paar-maanden-van-idee-tot-ijsbaan/165421007.html",
+        "published": "Fri, 04 Dec 2026 15:45:00 GMT",
+        "summary": ""
+      },
+      {
+        "title": "Lichtjesparade tovert Stadshart Lelystad om tot kerstwalhalla met twaalf praalwagens en tachtig kerstkramen",
+        "link": "https://www.flevopost.nl/lelystad/lichtjesparade-tovert-stadshart-lelystad-om-tot-kerstwalhalla-met-twaalf-praalwagens-en-tachtig-kerstkramen/165161038.html",
+        "published": "Thu, 03 Dec 2026 18:22:00 GMT",
+        "summary": ""
+      },
+      {
+        "title": "Ambitie Stadshart Lelystad is hoog, maar hoeveel mag het kosten?",
+        "link": "https://www.flevopost.nl/lelystad/ambitie-stadshart-lelystad-is-hoog-maar-hoeveel-mag-het-kosten/165453791.html",
+        "published": "Thu, 03 Dec 2026 10:08:00 GMT",
+        "summary": ""
+      },
+      {
+        "title": "Maurice de Hond veroordeeld tot voorwaardelijke celstraf om smaad",
+        "link": "https://www.flevopost.nl/lelystad/maurice-de-hond-veroordeeld-tot-voorwaardelijke-celstraf-om-smaad/165455009.html",
+        "published": "Wed, 02 Dec 2026 16:54:00 GMT",
+        "summary": ""
+      },
+      {
+        "title": "Eerste paal geslagen: Lelystad breidt sportcomplex De Rietlanden fors uit met nieuwe zalen",
+        "link": "https://www.flevopost.nl/lelystad/eerste-paal-geslagen-lelystad-breidt-sportcomplex-de-rietlanden-fors-uit-met-nieuwe-zalen/165440945.html",
+        "published": "Wed, 02 Dec 2026 16:28:00 GMT",
+        "summary": ""
+      },
+      {
+        "title": "Verlegging deel Oostvaardersdijk cruciaal voor Meerdijkhaven: gemeente Lelystad en waterschap starten gezamenlijk onderzoek",
+        "link": "https://www.flevopost.nl/lelystad/verlegging-deel-oostvaardersdijk-cruciaal-voor-meerdijkhaven-gemeente-lelystad-en-waterschap-starten-gezamenlijk-onderzoek/165431027.html",
+        "published": "Wed, 02 Dec 2026 12:27:50 GMT",
+        "summary": ""
+      },
+      {
+        "title": "Herinneren centraal bij Wereldlichtjesdag: zesde herdenking overleden kinderen in Lelystad",
+        "link": "https://www.flevopost.nl/lelystad/herinneren-centraal-bij-wereldlichtjesdag-zesde-herdenking-overleden-kinderen-in-lelystad/165365955.html",
+        "published": "Wed, 02 Dec 2026 08:57:00 GMT",
+        "summary": ""
+      },
+      {
+        "title": "Even buiten kijken | Dieren en het weer",
+        "link": "https://www.flevopost.nl/lelystad/even-buiten-kijken-dieren-en-het-weer/165076210.html",
+        "published": "Wed, 02 Dec 2026 07:00:00 GMT",
+        "summary": ""
+      },
+      {
+        "title": "Column Kees Bakker | De afdingmentaliteit van de Lelystadse raad leidt naar de volgende bestuurlijke crisis",
+        "link": "https://www.flevopost.nl/lelystad/column-kees-bakker-de-afdingmentaliteit-van-de-lelystadse-raad-leidt-naar-de-volgende-bestuurlijke-crisis/165297273.html",
+        "published": "Tue, 01 Dec 2026 18:40:00 GMT",
+        "summary": ""
+      },
+      {
+        "title": "Flevoland scoort laag op aantal huisartsen per inwoner",
+        "link": "https://www.flevopost.nl/regio/flevoland-scoort-laag-op-aantal-huisartsen-per-inwoner/165200914.html",
+        "published": "Sun, 29 Nov 2026 13:00:00 GMT",
+        "summary": ""
+      }
+    ],
+    "NOS": [
+      {
+        "title": "Friesland wil vervanging bruggen Afsluitdijk overnemen: 'Laat ons het maar doen'",
+        "link": "https://nos.nl/l/2642735",
+        "published": "Mon, 7 Dec 2026 14:26:37 +0100",
+        "summary": ""
+      }
+    ],
     "De Stentor": [
       {
         "title": "Humanistisch Verbond Lelystad-Dronten discussieert over ‘goede voornemens’",
@@ -1017,6 +715,308 @@
         "title": "Heb jij Kitty, Zorro of Milo gezien? Deze drie huisdieren worden in Lelystad vermist",
         "link": "https://www.destentor.nl/lelystad/heb-jij-kitty-zorro-of-milo-gezien-deze-drie-huisdieren-worden-in-lelystad-vermist~a2300e65/",
         "published": "Sun, 15 Nov 2026 10:10:46 GMT",
+        "summary": ""
+      }
+    ],
+    "Omroep Flevoland": [
+      {
+        "title": "Flevoland - Nieuwsoverzicht 08/12 | Aanhouding na schietpartij • Schapen omgekomen bij brand",
+        "link": "https://www.omroepflevoland.nl/nieuws/534517/nieuwsoverzicht-0812-or-aanhouding-na-schietpartij-*-schapen-omgekomen-bij-brand",
+        "published": "Tue, 08 Dec 2026 19:51:00 GMT+0200",
+        "summary": ""
+      },
+      {
+        "title": "Biddinghuizen - Eerste namen Lowlands bekend, ticketprijs blijft gelijk",
+        "link": "https://www.omroepflevoland.nl/nieuws/534396/eerste-namen-lowlands-bekend-ticketprijs-blijft-gelijk",
+        "published": "Tue, 08 Dec 2026 09:21:00 GMT+0200",
+        "summary": ""
+      },
+      {
+        "title": "Lelystad - Gevlucht voor huiselijk geweld, nu op ijskoude boot: 'Ik voel me nergens veilig'",
+        "link": "https://www.omroepflevoland.nl/nieuws/534379/gevlucht-voor-huiselijk-geweld-nu-op-ijskoude-boot:-'ik-voel-me-nergens-veilig'",
+        "published": "Tue, 08 Dec 2026 07:11:00 GMT+0200",
+        "summary": ""
+      },
+      {
+        "title": "Lelystad - Kaarslicht en saamhorigheid bij Chanoeka in centrum Lelystad",
+        "link": "https://www.omroepflevoland.nl/nieuws/534381/kaarslicht-en-saamhorigheid-bij-chanoeka-in-centrum-lelystad",
+        "published": "Tue, 08 Dec 2026 07:01:00 GMT+0200",
+        "summary": ""
+      },
+      {
+        "title": "Lelystad - Testbericht NL-Alert verraadt telefoons in de klas",
+        "link": "https://www.omroepflevoland.nl/nieuws/534374/testbericht-nl-alert-verraadt-telefoons-in-de-klas",
+        "published": "Mon, 07 Dec 2026 21:01:42 GMT+0200",
+        "summary": ""
+      },
+      {
+        "title": "Flevoland - Nieuwsoverzicht 07/12 | 'Politie-inzet Urk was noodzakelijk' • Schietpartij Almere",
+        "link": "https://www.omroepflevoland.nl/nieuws/534389/nieuwsoverzicht-0712-or-'politie-inzet-urk-was-noodzakelijk'-*-schietpartij-almere",
+        "published": "Mon, 07 Dec 2026 19:45:00 GMT+0200",
+        "summary": ""
+      },
+      {
+        "title": "Lelystad - Taakstraf voor bestuurder die vriendin achterliet na ongeluk: 'We gaan loesoe'",
+        "link": "https://www.omroepflevoland.nl/nieuws/534361/taakstraf-voor-bestuurder-die-vriendin-achterliet-na-ongeluk:-'we-gaan-loesoe'",
+        "published": "Mon, 07 Dec 2026 17:33:33 GMT+0200",
+        "summary": ""
+      },
+      {
+        "title": "Bant - Werkzaamheden A6 tussen Bant en Lemmer liggen stil tot eind december",
+        "link": "https://www.omroepflevoland.nl/nieuws/534312/werkzaamheden-a6-tussen-bant-en-lemmer-liggen-stil-tot-eind-december",
+        "published": "Mon, 07 Dec 2026 13:46:17 GMT+0200",
+        "summary": ""
+      },
+      {
+        "title": "Lelystad - Explosief afgegaan bij woning in Lelystad",
+        "link": "https://www.omroepflevoland.nl/nieuws/534310/explosief-afgegaan-bij-woning-in-lelystad",
+        "published": "Mon, 07 Dec 2026 11:55:20 GMT+0200",
+        "summary": ""
+      },
+      {
+        "title": "Flevoland - Weekweerbericht: Rust maakt plaats voor wind en regen",
+        "link": "https://www.omroepflevoland.nl/nieuws/534301/weekweerbericht:-rust-maakt-plaats-voor-wind-en-regen",
+        "published": "Mon, 07 Dec 2026 11:29:50 GMT+0200",
+        "summary": ""
+      },
+      {
+        "title": "Flevoland - Mist zorgde voor vertragingen in de ochtendspits",
+        "link": "https://www.omroepflevoland.nl/nieuws/534299/mist-zorgde-voor-vertragingen-in-de-ochtendspits",
+        "published": "Mon, 07 Dec 2026 09:33:45 GMT+0200",
+        "summary": ""
+      },
+      {
+        "title": "Lelystad - Bakactie voor zeldzame vorm van borstkanker gaat dit jaar niet door, bakker krijgt zelf kanker",
+        "link": "https://www.omroepflevoland.nl/nieuws/532499/bakactie-voor-zeldzame-vorm-van-borstkanker-gaat-dit-jaar-niet-door-bakker-krijgt-zelf-kanker",
+        "published": "Mon, 07 Dec 2026 07:00:00 GMT+0200",
+        "summary": ""
+      },
+      {
+        "title": "Lelystad - Steekincident in woning Grietenij Lelystad, politie houdt verdachte aan",
+        "link": "https://www.omroepflevoland.nl/nieuws/534280/steekincident-in-woning-grietenij-lelystad-politie-houdt-verdachte-aan",
+        "published": "Sun, 06 Dec 2026 23:37:12 GMT+0200",
+        "summary": ""
+      },
+      {
+        "title": "Lelystad - IJsbaan moet meer leven in stadshart Lelystad brengen",
+        "link": "https://www.omroepflevoland.nl/nieuws/534087/ijsbaan-moet-meer-leven-in-stadshart-lelystad-brengen",
+        "published": "Sat, 05 Dec 2026 18:08:07 GMT+0200",
+        "summary": ""
+      },
+      {
+        "title": "Lelystad - Glazen kas in hartje Lelystad biedt ruimte voor rouw én mooie herinneringen",
+        "link": "https://www.omroepflevoland.nl/nieuws/534049/glazen-kas-in-hartje-lelystad-biedt-ruimte-voor-rouw-en-mooie-herinneringen",
+        "published": "Sat, 05 Dec 2026 13:53:45 GMT+0200",
+        "summary": ""
+      },
+      {
+        "title": "Flevoland - Nieuwsoverzicht 04/12 | Stadsverwarming fors duurder • Urk veiligheidsrisicogebied tijdens Sinterklaasavond",
+        "link": "https://www.omroepflevoland.nl/nieuws/533884/nieuwsoverzicht-0412-or-stadsverwarming-fors-duurder-*-urk-veiligheidsrisicogebied-tijdens-sinterklaasavond",
+        "published": "Fri, 04 Dec 2026 18:45:00 GMT+0200",
+        "summary": ""
+      },
+      {
+        "title": "Flevoland - Almeerders vrezen hogere kosten stadsverwarming: 'Kies ik voor warmte of iets anders?'",
+        "link": "https://www.omroepflevoland.nl/nieuws/533942/almeerders-vrezen-hogere-kosten-stadsverwarming:-'kies-ik-voor-warmte-of-iets-anders'",
+        "published": "Fri, 04 Dec 2026 18:27:19 GMT+0200",
+        "summary": ""
+      },
+      {
+        "title": "Lelystad - Tweehonderd extra Lelystadse kinderen kunnen dankzij subsidie gaan sporten: ‘Iedereen moet mee kunnen doen’",
+        "link": "https://www.omroepflevoland.nl/nieuws/533749/tweehonderd-extra-lelystadse-kinderen-kunnen-dankzij-subsidie-gaan-sporten:-'iedereen-moet-mee-kunnen-doen'",
+        "published": "Fri, 04 Dec 2026 07:00:00 GMT+0200",
+        "summary": ""
+      },
+      {
+        "title": "Flevoland - Nieuwsoverzicht 03/12 | Is woningbouw op kasteelterrein wel een goed plan? • Ravage op weg: vrachtwagen met bieten gekanteld",
+        "link": "https://www.omroepflevoland.nl/nieuws/533734/nieuwsoverzicht-0312-or-is-woningbouw-op-kasteelterrein-wel-een-goed-plan-*-ravage-op-weg:-vrachtwagen-met-bieten-gekanteld",
+        "published": "Thu, 03 Dec 2026 19:30:00 GMT+0200",
+        "summary": ""
+      },
+      {
+        "title": "Lelystad - Tijdelijke noodbrug bij Houtribcomplex lijkt haalbaar, beperking voor zwaar verkeer kan dan drie jaar verkort worden",
+        "link": "https://www.omroepflevoland.nl/nieuws/533766/tijdelijke-noodbrug-bij-houtribcomplex-lijkt-haalbaar-beperking-voor-zwaar-verkeer-kan-dan-drie-jaar-verkort-worden",
+        "published": "Thu, 03 Dec 2026 15:49:54 GMT+0200",
+        "summary": ""
+      },
+      {
+        "title": "Flevoland - Flevoland onder tijdsdruk om nieuw contract busvervoer te regelen",
+        "link": "https://www.omroepflevoland.nl/nieuws/533654/flevoland-onder-tijdsdruk-om-nieuw-contract-busvervoer-te-regelen",
+        "published": "Thu, 03 Dec 2026 08:40:00 GMT+0200",
+        "summary": ""
+      },
+      {
+        "title": "Flevoland - Commissaris: vliegveld-advertenties niet bedoeld om verkiezingen te beïnvloeden",
+        "link": "https://www.omroepflevoland.nl/nieuws/533677/commissaris:-vliegveld-advertenties-niet-bedoeld-om-verkiezingen-te-beinvloeden",
+        "published": "Thu, 03 Dec 2026 07:33:00 GMT+0200",
+        "summary": ""
+      },
+      {
+        "title": "Flevoland - Nieuwsoverzicht 02/12 | Eerst onderuit, daarna aangereden door politie • Kan Suburbia nog gered worden?",
+        "link": "https://www.omroepflevoland.nl/nieuws/533638/nieuwsoverzicht-0212-or-eerst-onderuit-daarna-aangereden-door-politie-*-kan-suburbia-nog-gered-worden",
+        "published": "Wed, 02 Dec 2026 19:01:00 GMT+0200",
+        "summary": ""
+      },
+      {
+        "title": "Lelystad - Maurice de Hond veroordeeld tot voorwaardelijke celstraf van drie maanden voor smaad",
+        "link": "https://www.omroepflevoland.nl/nieuws/533639/maurice-de-hond-veroordeeld-tot-voorwaardelijke-celstraf-van-drie-maanden-voor-smaad",
+        "published": "Wed, 02 Dec 2026 15:22:00 GMT+0200",
+        "summary": ""
+      },
+      {
+        "title": "Flevoland - Flevoland krijgt extra intercity's, ook tijdelijk meer OV-fietsen in Almere",
+        "link": "https://www.omroepflevoland.nl/nieuws/532856/flevoland-krijgt-extra-intercity's-ook-tijdelijk-meer-ov-fietsen-in-almere",
+        "published": "Wed, 02 Dec 2026 14:33:00 GMT+0200",
+        "summary": ""
+      },
+      {
+        "title": "Lelystad - Steigers bij Hollandse Hout worden voorlopig niet weggehaald, afspraak met omwonenden niet nagekomen",
+        "link": "https://www.omroepflevoland.nl/nieuws/533572/steigers-bij-hollandse-hout-worden-voorlopig-niet-weggehaald-afspraak-met-omwonenden-niet-nagekomen",
+        "published": "Wed, 02 Dec 2026 13:37:00 GMT+0200",
+        "summary": ""
+      },
+      {
+        "title": "Flevoland - Vogelweg dag dicht voor spoedreparatie aan het asfalt",
+        "link": "https://www.omroepflevoland.nl/nieuws/533607/vogelweg-dag-dicht-voor-spoedreparatie-aan-het-asfalt",
+        "published": "Wed, 02 Dec 2026 11:54:30 GMT+0200",
+        "summary": ""
+      },
+      {
+        "title": "Lelystad - Extra geld voor Stadshart verdeelt gemeenteraad",
+        "link": "https://www.omroepflevoland.nl/nieuws/533573/extra-geld-voor-stadshart-verdeelt-gemeenteraad",
+        "published": "Wed, 02 Dec 2026 10:55:22 GMT+0200",
+        "summary": ""
+      },
+      {
+        "title": "Lelystad - Ontbreken zorg kinderen Careforyou zit wethouder niet lekker",
+        "link": "https://www.omroepflevoland.nl/nieuws/533568/ontbreken-zorg-kinderen-careforyou-zit-wethouder-niet-lekker",
+        "published": "Wed, 02 Dec 2026 07:55:00 GMT+0200",
+        "summary": ""
+      },
+      {
+        "title": "Lelystad - Gemeente Lelystad ziet veranderingen bij station als vooruitgang, inwoners niet",
+        "link": "https://www.omroepflevoland.nl/nieuws/533567/gemeente-lelystad-ziet-veranderingen-bij-station-als-vooruitgang-inwoners-niet",
+        "published": "Wed, 02 Dec 2026 07:00:00 GMT+0200",
+        "summary": ""
+      },
+      {
+        "title": "Lelystad - Advies: milieugevolgen en alternatieven datacenter Lelystad beter onderzoeken",
+        "link": "https://www.omroepflevoland.nl/nieuws/533483/advies:-milieugevolgen-en-alternatieven-datacenter-lelystad-beter-onderzoeken",
+        "published": "Tue, 01 Dec 2026 21:05:00 GMT+0200",
+        "summary": ""
+      },
+      {
+        "title": "Flevoland - Nieuwsoverzicht 01/12 | Zes jaar cel voor moordplan Syriër • Huis Pakistaanse christenen beschoten",
+        "link": "https://www.omroepflevoland.nl/nieuws/533373/nieuwsoverzicht-0112-or-zes-jaar-cel-voor-moordplan-syrier-*-huis-pakistaanse-christenen-beschoten",
+        "published": "Tue, 01 Dec 2026 19:45:00 GMT+0200",
+        "summary": ""
+      },
+      {
+        "title": "Lelystad - Ruim 200 woningen in Atolwijk worden opgeknapt",
+        "link": "https://www.omroepflevoland.nl/nieuws/533484/ruim-200-woningen-in-atolwijk-worden-opgeknapt",
+        "published": "Tue, 01 Dec 2026 18:44:10 GMT+0200",
+        "summary": ""
+      },
+      {
+        "title": "Flevoland - 'Jongeren uit NOP die in Dronten studeren, kopen brommer als alternatief voor falend busvervoer'",
+        "link": "https://www.omroepflevoland.nl/nieuws/533458/'jongeren-uit-nop-die-in-dronten-studeren-kopen-brommer-als-alternatief-voor-falend-busvervoer'",
+        "published": "Tue, 01 Dec 2026 15:12:53 GMT+0200",
+        "summary": ""
+      },
+      {
+        "title": "Lelystad - Auto vliegt uit de bocht: onduidelijk wie achter het stuur zat, inzittenden moeten blazen",
+        "link": "https://www.omroepflevoland.nl/nieuws/533475/auto-vliegt-uit-de-bocht:-onduidelijk-wie-achter-het-stuur-zat-inzittenden-moeten-blazen",
+        "published": "Tue, 01 Dec 2026 14:35:55 GMT+0200",
+        "summary": ""
+      },
+      {
+        "title": "Lelystad - Provincie gedoogt illegaal luchtfilter van asfaltcentrale, 'In belang van omwonenden'",
+        "link": "https://www.omroepflevoland.nl/nieuws/533456/provincie-gedoogt-illegaal-luchtfilter-van-asfaltcentrale-'in-belang-van-omwonenden'",
+        "published": "Tue, 01 Dec 2026 12:56:30 GMT+0200",
+        "summary": ""
+      },
+      {
+        "title": "Flevoland - Dronten en Noordoostpolder trekken zwaarste last in Flevolandse asielopvang",
+        "link": "https://www.omroepflevoland.nl/nieuws/533464/dronten-en-noordoostpolder-trekken-zwaarste-last-in-flevolandse-asielopvang",
+        "published": "Tue, 01 Dec 2026 12:45:53 GMT+0200",
+        "summary": ""
+      },
+      {
+        "title": "Flevoland - Klein beetje extra stroom beschikbaar voor Flevoland, vooral voor projecten met maatschappelijke prioriteit",
+        "link": "https://www.omroepflevoland.nl/nieuws/533343/klein-beetje-extra-stroom-beschikbaar-voor-flevoland-vooral-voor-projecten-met-maatschappelijke-prioriteit",
+        "published": "Mon, 30 Nov 2026 14:10:09 GMT+0200",
+        "summary": ""
+      },
+      {
+        "title": "Flevoland - Weekweerbericht: Meteorologische winter start zacht en overwegend droog",
+        "link": "https://www.omroepflevoland.nl/nieuws/533333/weekweerbericht:-meteorologische-winter-start-zacht-en-overwegend-droog",
+        "published": "Mon, 30 Nov 2026 11:40:24 GMT+0200",
+        "summary": ""
+      },
+      {
+        "title": "Flevoland - Hinder verwacht in de ochtendspits voor treinreizigers tussen Flevoland en Amsterdam",
+        "link": "https://www.omroepflevoland.nl/nieuws/533268/hinder-verwacht-in-de-ochtendspits-voor-treinreizigers-tussen-flevoland-en-amsterdam",
+        "published": "Sun, 29 Nov 2026 19:21:37 GMT+0200",
+        "summary": ""
+      },
+      {
+        "title": "Lelystad - Nieuwbouw De Albatros in Lelystad later klaar dan eerder gepland: oplevering eind 2028",
+        "link": "https://www.omroepflevoland.nl/nieuws/533245/nieuwbouw-de-albatros-in-lelystad-later-klaar-dan-eerder-gepland:-oplevering-eind-2028",
+        "published": "Sun, 29 Nov 2026 16:57:00 GMT+0200",
+        "summary": ""
+      },
+      {
+        "title": "Flevoland - Schaatsbanen in Lelystad en Swifterbant open na koude vrijdagnacht, ook drukte op Oostvaardersplassen",
+        "link": "https://www.omroepflevoland.nl/nieuws/533117/schaatsbanen-in-lelystad-en-swifterbant-open-na-koude-vrijdagnacht-ook-drukte-op-oostvaardersplassen",
+        "published": "Sat, 28 Nov 2026 13:31:54 GMT+0200",
+        "summary": ""
+      },
+      {
+        "title": "Flevoland - ChristenUnie ziet crisis in streekvervoer als 'landelijk probleem'",
+        "link": "https://www.omroepflevoland.nl/nieuws/532987/christenunie-ziet-crisis-in-streekvervoer-als-'landelijk-probleem'",
+        "published": "Sat, 28 Nov 2026 10:00:00 GMT+0200",
+        "summary": ""
+      },
+      {
+        "title": "Flevoland - Nieuwsoverzicht 27/11 | Schaatskoorts is er, ijs nog (net) niet • Bijzondere onderscheiding voor moed bij schietpartij",
+        "link": "https://www.omroepflevoland.nl/nieuws/533015/nieuwsoverzicht-2711-or-schaatskoorts-is-er-ijs-nog-(net)-niet-*-bijzondere-onderscheiding-voor-moed-bij-schietpartij",
+        "published": "Fri, 27 Nov 2026 19:05:01 GMT+0200",
+        "summary": ""
+      },
+      {
+        "title": "Flevoland - Wereldwinkel Lelystad vraagt klanten juist méér te betalen op Black Friday",
+        "link": "https://www.omroepflevoland.nl/nieuws/533041/wereldwinkel-lelystad-vraagt-klanten-juist-meer-te-betalen-op-black-friday",
+        "published": "Fri, 27 Nov 2026 18:45:04 GMT+0200",
+        "summary": ""
+      },
+      {
+        "title": "Lelystad - Lelystadse betrokkenheid bij grote partij illegale sigaretten in Brabant",
+        "link": "https://www.omroepflevoland.nl/nieuws/533029/lelystadse-betrokkenheid-bij-grote-partij-illegale-sigaretten-in-brabant",
+        "published": "Fri, 27 Nov 2026 17:27:32 GMT+0200",
+        "summary": ""
+      },
+      {
+        "title": "Lelystad - Fietser gewond na botsing met auto in Lelystad",
+        "link": "https://www.omroepflevoland.nl/nieuws/533022/fietser-gewond-na-botsing-met-auto-in-lelystad",
+        "published": "Fri, 27 Nov 2026 17:14:14 GMT+0200",
+        "summary": ""
+      },
+      {
+        "title": "Flevoland - Schaatskoorts: nog weinig ijs op Flevolandse ijsbanen, zaterdag gloort hoop",
+        "link": "https://www.omroepflevoland.nl/nieuws/533013/schaatskoorts:-nog-weinig-ijs-op-flevolandse-ijsbanen-zaterdag-gloort-hoop",
+        "published": "Fri, 27 Nov 2026 16:55:29 GMT+0200",
+        "summary": ""
+      },
+      {
+        "title": "Lelystad - Vijf ton voor elektrische luchtvaart op Lelystad Airport: kansen of weggegooid geld?",
+        "link": "https://www.omroepflevoland.nl/nieuws/532970/vijf-ton-voor-elektrische-luchtvaart-op-lelystad-airport:-kansen-of-weggegooid-geld",
+        "published": "Fri, 27 Nov 2026 16:36:31 GMT+0200",
+        "summary": ""
+      },
+      {
+        "title": "Lelystad - Automobilist gewond bij botsing met vrachtwagen in Lelystad",
+        "link": "https://www.omroepflevoland.nl/nieuws/532943/automobilist-gewond-bij-botsing-met-vrachtwagen-in-lelystad",
+        "published": "Fri, 27 Nov 2026 07:54:52 GMT+0200",
         "summary": ""
       }
     ]

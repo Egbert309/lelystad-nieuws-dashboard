@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T11:07:25.841218+00:00",
+  "updated": "2026-12-11T12:07:27.020351+00:00",
   "sources": {
     "Flevopost": [
       {
@@ -162,15 +162,6 @@
         "title": "Flevoland scoort laag op aantal huisartsen per inwoner",
         "link": "https://www.flevopost.nl/regio/flevoland-scoort-laag-op-aantal-huisartsen-per-inwoner/165200914.html",
         "published": "Sun, 29 Nov 2026 13:00:00 GMT",
-        "summary": ""
-      }
-    ],
-    "Nu.nl": [],
-    "NOS": [
-      {
-        "title": "Friesland wil vervanging bruggen Afsluitdijk overnemen: 'Laat ons het maar doen'",
-        "link": "https://nos.nl/l/2642735",
-        "published": "Mon, 7 Dec 2026 14:26:37 +0100",
         "summary": ""
       }
     ],
@@ -476,6 +467,14 @@
         "summary": ""
       }
     ],
+    "NOS": [
+      {
+        "title": "Friesland wil vervanging bruggen Afsluitdijk overnemen: 'Laat ons het maar doen'",
+        "link": "https://nos.nl/l/2642735",
+        "published": "Mon, 7 Dec 2026 14:26:37 +0100",
+        "summary": ""
+      }
+    ],
     "De Stentor": [
       {
         "title": "Bijna zeven ton extra voor museum Batavialand, maar wanneer is het genoeg, vraagt raad zich af",
@@ -778,6 +777,7 @@
         "summary": ""
       }
     ],
+    "Nu.nl": [],
     "Radio Lelystad": [
       {
         "title": "Gemeenteraad Lelystad heeft extra geld voor Batavialand er wel voor over",

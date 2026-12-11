@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T08:07:23.810170+00:00",
+  "updated": "2026-12-11T09:07:30.239719+00:00",
   "sources": {
     "De Stentor": [
       {
@@ -303,15 +303,13 @@
         "summary": ""
       }
     ],
-    "NOS": [
-      {
-        "title": "Friesland wil vervanging bruggen Afsluitdijk overnemen: 'Laat ons het maar doen'",
-        "link": "https://nos.nl/l/2642735",
-        "published": "Mon, 7 Dec 2026 14:26:37 +0100",
-        "summary": ""
-      }
-    ],
     "Flevopost": [
+      {
+        "title": "Drie verdachten aangehouden bij drugsacties in Lelystad",
+        "link": "https://www.flevopost.nl/lelystad/drie-verdachten-aangehouden-bij-drugsacties-in-lelystad/165989998.html",
+        "published": "Fri, 11 Dec 2026 08:59:00 GMT",
+        "summary": ""
+      },
       {
         "title": "Negen dagen geen treinen tussen Lelystad en Zwolle door werkzaamheden",
         "link": "https://www.flevopost.nl/regio/negen-dagen-geen-treinen-tussen-lelystad-en-zwolle-door-werkzaamheden/165984397.html",
@@ -463,7 +461,22 @@
         "summary": ""
       }
     ],
+    "NOS": [
+      {
+        "title": "Friesland wil vervanging bruggen Afsluitdijk overnemen: 'Laat ons het maar doen'",
+        "link": "https://nos.nl/l/2642735",
+        "published": "Mon, 7 Dec 2026 14:26:37 +0100",
+        "summary": ""
+      }
+    ],
+    "Nu.nl": [],
     "Radio Lelystad": [
+      {
+        "title": "Meevaller voor poppodium vangt tegenvaller op, maar gemeenteraad is niet blij",
+        "link": "https://radiolelystad.nl/meevaller-voor-poppodium-vangt-tegenvaller-op-maar-gemeenteraad-is-niet-blij",
+        "published": "vrijdag 11 december 2026",
+        "summary": ""
+      },
       {
         "title": "Drie mensen aangehouden na anonieme tips over drugshandel",
         "link": "https://radiolelystad.nl/drie-mensen-aangehouden-na-anonieme-tips-over-drugshandel",
@@ -757,15 +770,15 @@
         "link": "https://radiolelystad.nl/liefde-voor-sport-centraal-tijdens-sportverkiezingen-2026-op-je-59ste-nog-230-kilo-tillen-kan-gewoon",
         "published": "woensdag 25 november 2026",
         "summary": ""
-      },
-      {
-        "title": "Laatste udate: 1 zwaargewonde bij crash  bus en truck op Larserweg",
-        "link": "https://radiolelystad.nl/vijf-zwaargewonden-door-aanrijding-tussen-bus-en-vrachtwagen-op-larserweg",
-        "published": "woensdag 25 november 2026",
-        "summary": ""
       }
     ],
     "Omroep Flevoland": [
+      {
+        "title": "Lelystad - Ondanks meevaller wordt poppodium in Lelystad toch duurder",
+        "link": "https://www.omroepflevoland.nl/nieuws/534834/ondanks-meevaller-wordt-poppodium-in-lelystad-toch-duurder",
+        "published": "Fri, 11 Dec 2026 10:55:54 GMT+0200",
+        "summary": ""
+      },
       {
         "title": "Lelystad - Bouw extra beveiligde rechtbank Lelystad op losse schroeven na aangenomen motie",
         "link": "https://www.omroepflevoland.nl/nieuws/534820/bouw-extra-beveiligde-rechtbank-lelystad-op-losse-schroeven-na-aangenomen-motie",
@@ -1059,14 +1072,7 @@
         "link": "https://www.omroepflevoland.nl/nieuws/533333/weekweerbericht:-meteorologische-winter-start-zacht-en-overwegend-droog",
         "published": "Mon, 30 Nov 2026 11:40:24 GMT+0200",
         "summary": ""
-      },
-      {
-        "title": "Flevoland - Hinder verwacht in de ochtendspits voor treinreizigers tussen Flevoland en Amsterdam",
-        "link": "https://www.omroepflevoland.nl/nieuws/533268/hinder-verwacht-in-de-ochtendspits-voor-treinreizigers-tussen-flevoland-en-amsterdam",
-        "published": "Sun, 29 Nov 2026 19:21:37 GMT+0200",
-        "summary": ""
       }
-    ],
-    "Nu.nl": []
+    ]
   }
 }

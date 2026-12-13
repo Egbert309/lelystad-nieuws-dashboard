@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-13T18:08:14.024258+00:00",
+  "updated": "2026-12-13T19:08:08.953270+00:00",
   "sources": {
-    "NOS": [],
+    "Nu.nl": [],
     "Omroep Flevoland": [
       {
         "title": "Flevoland - Lichtjesparade Lelystad groter dan ooit: vechtpartijtje zorgt voor gat tussen 13 praalwagens",
@@ -304,6 +304,7 @@
         "summary": ""
       }
     ],
+    "NOS": [],
     "De Stentor": [
       {
         "title": "Lichtjes, muziek en winterse sfeer: zo zag de Lichtjesparade in Lelystad eruit",
@@ -1101,7 +1102,6 @@
         "published": "vrijdag 27 november 2026",
         "summary": ""
       }
-    ],
-    "Nu.nl": []
+    ]
   }
 }

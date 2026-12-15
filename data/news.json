@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T13:08:10.556255+00:00",
+  "updated": "2026-12-15T14:08:12.078865+00:00",
   "sources": {
     "Omroep Flevoland": [
       {
@@ -303,10 +303,16 @@
         "summary": ""
       }
     ],
-    "Nu.nl": [],
+    "NOS": [],
     "Radio Lelystad": [
       {
-        "title": "Het nieuwjaarsconcert van het Apollo Ensemble is dit jaar Franse barok",
+        "title": "Petitie online voor behoud van het bezoekerscentrum Oostvaardersplassen",
+        "link": "https://radiolelystad.nl/petitie-voor-behoud-bezoekerscentrum-oostvaardersplassen",
+        "published": "dinsdag 15 december 2026",
+        "summary": ""
+      },
+      {
+        "title": "Het nieuwjaarsconcert van het Apollo Ensemble is deze keer Franse barok",
         "link": "https://radiolelystad.nl/het-nieuwjaarsconcert-van-het-apollo-ensemble-is-dit-jaar-franse-barok",
         "published": "dinsdag 15 december 2026",
         "summary": ""
@@ -598,15 +604,15 @@
         "link": "https://radiolelystad.nl/rechtbank-verlengt-tbs-in-twee-dossiers-doodslag-in-de-stelling-en-de-open-gaskraan",
         "published": "dinsdag 01 december 2026",
         "summary": ""
-      },
-      {
-        "title": "Peace, shalom: zingen over, voor met en in vrede in Theater Posa  (video)",
-        "link": "https://radiolelystad.nl/peace-shalom-zingen-over-voor-met-en-in-vrede-video",
-        "published": "dinsdag 01 december 2026",
-        "summary": ""
       }
     ],
     "De Stentor": [
+      {
+        "title": "ANWB opent deze week nieuwe winkel aan De Promesse in Lelystad",
+        "link": "https://www.destentor.nl/lelystad/anwb-opent-deze-week-nieuwe-winkel-aan-de-promesse-in-lelystad~a4f3b90a/",
+        "published": "Tue, 15 Dec 2026 13:11:00 GMT",
+        "summary": ""
+      },
       {
         "title": "Raad van Lelystad neemt achter gesloten deuren besluit over burgemeester",
         "link": "https://www.destentor.nl/lelystad/raad-van-lelystad-neemt-achter-gesloten-deuren-besluit-over-burgemeester~a7d710c0/",
@@ -900,15 +906,8 @@
         "link": "https://www.destentor.nl/lelystad/kinderen-gewond-en-bus-opengereten-dit-weten-we-nu-over-ernstig-ongeluk-in-flevoland~a301f615/",
         "published": "Wed, 25 Nov 2026 10:29:00 GMT",
         "summary": ""
-      },
-      {
-        "title": "Afgelopen week 32 meldingen van de gemeente over sloop, bomenkap en verkeer in Lelystad",
-        "link": "https://www.destentor.nl/lelystad/afgelopen-week-32-meldingen-van-de-gemeente-over-sloop-bomenkap-en-verkeer-in-lelystad~a79490f6/",
-        "published": "Wed, 25 Nov 2026 10:02:09 GMT",
-        "summary": ""
       }
     ],
-    "NOS": [],
     "Flevopost": [
       {
         "title": "Gemeenteraad Lelystad wil graag door met burgemeester Mieke Baltus",
@@ -1126,6 +1125,7 @@
         "published": "Sun, 29 Nov 2026 13:00:00 GMT",
         "summary": ""
       }
-    ]
+    ],
+    "Nu.nl": []
   }
 }

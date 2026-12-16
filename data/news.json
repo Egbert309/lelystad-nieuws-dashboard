@@ -1,7 +1,316 @@
 {
-  "updated": "2026-12-16T16:08:08.958863+00:00",
+  "updated": "2026-12-16T17:08:04.273831+00:00",
   "sources": {
+    "Radio Lelystad": [
+      {
+        "title": "Lelystedelingen die niets in Stadshart te zoeken hebben, rijden nog niet om",
+        "link": "https://radiolelystad.nl/lelystedelingen-die-niets-in-stadshart-te-zoeken-hebben-rijden-nog-niet-om",
+        "published": "woensdag 16 december 2026",
+        "summary": ""
+      },
+      {
+        "title": "Mogelijke aanrander meisjes blijkt 19-jarige zoon van de juf van de kinderopvang",
+        "link": "https://radiolelystad.nl/mogelijke-aanrander-meisjes-blijkt-19-jarige-zoon-van-de-juf-van-hun-kinderopvang",
+        "published": "woensdag 16 december 2026",
+        "summary": ""
+      },
+      {
+        "title": "Ambitie voor Stadshart vraagt om strategie en agenda, maar met minder geld",
+        "link": "https://radiolelystad.nl/ambitie-voor-stadshart-vraagt-om-strategie-en-een-agenda-maar-wel-met-minder-geld",
+        "published": "woensdag 16 december 2026",
+        "summary": ""
+      },
+      {
+        "title": "Tijd was het probleem bij aanvraag vergunning vuurwerkshow in Lelystad-Haven",
+        "link": "https://radiolelystad.nl/tijd-was-het-probleem-bij-aanvraag-vergunning-vuurwerkshow-in-lelystad-haven",
+        "published": "woensdag 16 december 2026",
+        "summary": ""
+      },
+      {
+        "title": "Van eenzame ouderen tot jongeren op fatbikes: rouwen en vieren in een kas op het Dukaatplein",
+        "link": "https://radiolelystad.nl/eenzame-ouderen-en-jongeren-op-fatbikes-rouwen-en-vieren-in-de-kas",
+        "published": "woensdag 16 december 2026",
+        "summary": ""
+      },
+      {
+        "title": "Subsidie op  thuisbatterijen vanaf 12 januari weer aan te vragen",
+        "link": "https://radiolelystad.nl/subsidie-thuisbatterijen-vanaf-12-januari-weer-aan-te-vragen",
+        "published": "woensdag 16 december 2026",
+        "summary": ""
+      },
+      {
+        "title": "Akkoord over bouw noodwoningen voor Oekraïners vanwege sluiting opvang SGL",
+        "link": "https://radiolelystad.nl/raad-stemt-in-met-tijdelijke-woningen-voor-oekrainers-om-noodopvang-sgl-te-kunnen-sluiten",
+        "published": "woensdag 16 december 2026",
+        "summary": ""
+      },
+      {
+        "title": "Gemeenteraad snoept iets van btw-meevaller op nieuwbouw Corneel af voor andere zaken",
+        "link": "https://radiolelystad.nl/gemeenteraad-snoept-iets-van-btw-meevaller-op-nieuwbouw-corneel-af-voor-andere-zaken",
+        "published": "woensdag 16 december 2026",
+        "summary": ""
+      },
+      {
+        "title": "Gedicht van de week: Stilstaan in Gedachten (Juul Baars)",
+        "link": "https://radiolelystad.nl/gedicht-van-de-week-stilstaan-in-gedachten-juul-baars",
+        "published": "woensdag 16 december 2026",
+        "summary": ""
+      },
+      {
+        "title": "Toko Sindjaja maakt zich ernstige zorgen over zijn toekomst nu sloop aanstaande lijkt",
+        "link": "https://radiolelystad.nl/toko-sindjaja-maakt-zich-ernstige-zorgen-over-haar-toekomst-nu-sloop-aanstaande-lijkt",
+        "published": "dinsdag 15 december 2026",
+        "summary": ""
+      },
+      {
+        "title": "Gemeente gaat praten met schietvereniging De Treffers over eventuele andere plek",
+        "link": "https://radiolelystad.nl/gemeente-gaat-in-gesprek-met-schietvereniging-de-treffers-over-eventuele-andere-locatie",
+        "published": "dinsdag 15 december 2026",
+        "summary": ""
+      },
+      {
+        "title": "Minister mag wachten met natuurvergunning Airport tot uitspraak Raad van State",
+        "link": "https://radiolelystad.nl/minister-mag-wachten-met-natuurvergunning-airport-tot-uitspraak-raad-van-state",
+        "published": "dinsdag 15 december 2026",
+        "summary": ""
+      },
+      {
+        "title": "Petitie online voor behoud van het bezoekerscentrum Oostvaardersplassen",
+        "link": "https://radiolelystad.nl/petitie-voor-behoud-bezoekerscentrum-oostvaardersplassen",
+        "published": "dinsdag 15 december 2026",
+        "summary": ""
+      },
+      {
+        "title": "Het nieuwjaarsconcert van het Apollo Ensemble is deze keer Franse barok",
+        "link": "https://radiolelystad.nl/het-nieuwjaarsconcert-van-het-apollo-ensemble-is-dit-jaar-franse-barok",
+        "published": "dinsdag 15 december 2026",
+        "summary": ""
+      },
+      {
+        "title": "Weer eens wat anders dan met de kinderwagen naar het park: zwemles (video)",
+        "link": "https://radiolelystad.nl/weer-eens-wat-anders-dan-met-de-kinderwagen-naar-het-park-zwemles-video",
+        "published": "dinsdag 15 december 2026",
+        "summary": ""
+      },
+      {
+        "title": "Gemeenteraad stemt in met herbenoeming van Mieke Baltus als burgemeester",
+        "link": "https://radiolelystad.nl/gemeenteraad-stemt-in-met-herbenoeming-van-mieke-baltus-als-burgemeester",
+        "published": "maandag 14 december 2026",
+        "summary": ""
+      },
+      {
+        "title": "Noordersluis moet veiliger worden voor fietsers, vindt de wethouder",
+        "link": "https://radiolelystad.nl/noordersluis-moet-veiliger-worden-voor-fietsers-vindt-wethouder",
+        "published": "maandag 14 december 2026",
+        "summary": ""
+      },
+      {
+        "title": "Geen nestelende zwaluwen, reparatie brug Swifterringweg kan binnenkort beginnen",
+        "link": "https://radiolelystad.nl/geen-nestelende-zwaluwen-geconstateerd-reparatie-brug-swifterringweg-kan-beginnen",
+        "published": "maandag 14 december 2026",
+        "summary": ""
+      },
+      {
+        "title": "Tot nader order snelheidsbeperking op Ketelbrug vanwege scheuren in het wegdek",
+        "link": "https://radiolelystad.nl/snelheidsbeperking-op-ketelbrug-vanwege-scheuren-in-het-wegdek",
+        "published": "maandag 14 december 2026",
+        "summary": ""
+      },
+      {
+        "title": "Duizenden mensen komen in de kerststemming tijdens de Lichtjesparade",
+        "link": "https://radiolelystad.nl/duizenden-mensen-komen-in-de-kerststemming-tijdens-de-lichtjesparade",
+        "published": "zondag 13 december 2026",
+        "summary": ""
+      },
+      {
+        "title": "Gelijkspel op Sportpark Langezand, SV Lelystad ’67- Sportclub Deventer eindigt in 1-1",
+        "link": "https://radiolelystad.nl/gelijkspel-op-sportpark-langezand-sv-lelystad-67-sportclub-deventer-eindigt-in-1-1",
+        "published": "zondag 13 december 2026",
+        "summary": ""
+      },
+      {
+        "title": "Unicum verliest wedstrijd tegen MVV én de aansluiting met de top",
+        "link": "https://radiolelystad.nl/unicum-verliest-wedstrijd-tegen-mvv-en-de-aansluiting-met-de-top",
+        "published": "zondag 13 december 2026",
+        "summary": ""
+      },
+      {
+        "title": "SV Batavia verliest met 0-6, doelsaldo nu -50",
+        "link": "https://radiolelystad.nl/sv-batavia-verliest-met-0-6-doelsaldo-nu-50",
+        "published": "zondag 13 december 2026",
+        "summary": ""
+      },
+      {
+        "title": "Geld voor deelname aan sport en cultuur via Jeugdfonds is hard nodig",
+        "link": "https://radiolelystad.nl/geld-voor-deelname-aan-sport-en-cultuur-via-jeugdfonds-is-hard-nodig",
+        "published": "vrijdag 11 december 2026",
+        "summary": ""
+      },
+      {
+        "title": "Jongeren Oost hebben nu eigen plek om met hulp aan hun toekomst te werken: BASE",
+        "link": "https://radiolelystad.nl/jongeren-oost-hebben-nu-eigen-plek-om-mt-hulp-aan-hun-toekomst-te-werken",
+        "published": "vrijdag 11 december 2026",
+        "summary": ""
+      },
+      {
+        "title": "Gemeenteraad Lelystad heeft extra geld voor Batavialand er wel voor over",
+        "link": "https://radiolelystad.nl/gemeenteraad-lelystad-heeft-extra-geld-voor-batavialand-er-voor-over",
+        "published": "vrijdag 11 december 2026",
+        "summary": ""
+      },
+      {
+        "title": "Zuigerplasdreef wordt  2x eenbaans tussen Binnenhavenweg en Agorabaan",
+        "link": "https://radiolelystad.nl/zuigerplasdreef-wordt-tussen-binnenhavenweg-en-agorabaan-twee-keer-eenbaans",
+        "published": "vrijdag 11 december 2026",
+        "summary": ""
+      },
+      {
+        "title": "Meevaller voor poppodium vangt tegenvaller op, maar raad is niet blij",
+        "link": "https://radiolelystad.nl/meevaller-voor-poppodium-vangt-tegenvaller-op-maar-gemeenteraad-is-niet-blij",
+        "published": "vrijdag 11 december 2026",
+        "summary": ""
+      },
+      {
+        "title": "Update: Kamer wil geplande beveiligde rechtbank in Lelystad schrappen",
+        "link": "https://radiolelystad.nl/kamerlid-ellian-wil-geplande-beveiligde-rechtbank-in-lelystad-schrappen",
+        "published": "vrijdag 11 december 2026",
+        "summary": ""
+      },
+      {
+        "title": "Drie mensen aangehouden na anonieme tips over drugshandel",
+        "link": "https://radiolelystad.nl/drie-mensen-aangehouden-na-anonieme-tips-over-drugshandel",
+        "published": "donderdag 10 december 2026",
+        "summary": ""
+      },
+      {
+        "title": "Een week lang geen treinen tussen Lelystad en Zwolle, wel bussen langs alle stations",
+        "link": "https://radiolelystad.nl/een-week-lang-geen-treinen-tussen-lelystad-dronten-en-zwolle",
+        "published": "donderdag 10 december 2026",
+        "summary": ""
+      },
+      {
+        "title": "Experts van buiten gaan ontwikkeling stad begeleiden (en iets doen aan ongelijkheid)",
+        "link": "https://radiolelystad.nl/experts-van-buiten-gaan-ontwikkeling-van-de-stad-begeleiden",
+        "published": "donderdag 10 december 2026",
+        "summary": ""
+      },
+      {
+        "title": "Bewoners Stelling 10 tm 13 willen hun parkeerruimte snel en volledig  voor zichzelf",
+        "link": "https://radiolelystad.nl/bewoners-stelling-10t-m13-willen-hun-parkeerruimte-snel-en-volledig-voor-buurt-alleen",
+        "published": "donderdag 10 december 2026",
+        "summary": ""
+      },
+      {
+        "title": "Doodrijden medebestuurder met dik 195 en show op Snapchat: drie jaar cel",
+        "link": "https://radiolelystad.nl/drie-jaar-cel-na-doodrijden-medebestuurder-met-dik-195-en-show-op-snapchat",
+        "published": "woensdag 09 december 2026",
+        "summary": ""
+      },
+      {
+        "title": "Centrada laat in nieuwe flats zelf een open glasvezelnet aanleggen",
+        "link": "https://radiolelystad.nl/centrada-laat-in-nieuwe-flats-zelf-een-open-glasvezelnet-aanleggen",
+        "published": "woensdag 09 december 2026",
+        "summary": ""
+      },
+      {
+        "title": "Ook legaal gekweekte wiet is niet reukloos, omwonenden van Oostervaart klagen",
+        "link": "https://radiolelystad.nl/ook-legaal-gekweekte-wiet-is-niet-reukloos-omwonenden-van-oostervaart-klagen",
+        "published": "woensdag 09 december 2026",
+        "summary": ""
+      },
+      {
+        "title": "Gedicht van de week: Dit is wat er gebeurt (Nienke van Turnhout)",
+        "link": "https://radiolelystad.nl/gedicht-van-de-week-dit-is-wat-er-gebeurt-nienke-van-turnhout",
+        "published": "woensdag 09 december 2026",
+        "summary": ""
+      },
+      {
+        "title": "Ook Lola Young en Robyn naar Lowlands, Festileaks voorspelt de programmaposter",
+        "link": "https://radiolelystad.nl/ook-lola-young-en-robyn-naar-lowlands-festileaks-voorspelt-de-programmaposter",
+        "published": "dinsdag 08 december 2026",
+        "summary": ""
+      },
+      {
+        "title": "Gezocht: iemand die biosupermarkt De Ekolander overneemt van Thieu en Annie",
+        "link": "https://radiolelystad.nl/gezocht-iemand-die-biosupermarkt-ekolander-overneemt-van-thieu-en-annie",
+        "published": "dinsdag 08 december 2026",
+        "summary": ""
+      },
+      {
+        "title": "Dertig al lopende projecten moeten één kant op: naar een levendig Stadshart",
+        "link": "https://radiolelystad.nl/dertig-al-lopende-projecten-moeten-een-kant-op-naar-een-levendig-stadshart",
+        "published": "dinsdag 08 december 2026",
+        "summary": ""
+      },
+      {
+        "title": "Voorverkoop voor Lowlands begint zaterdag al; prijs niet omhoog gegaan",
+        "link": "https://radiolelystad.nl/voorverkoop-voor-lowlands-start-aanstaande-zaterdag-al",
+        "published": "maandag 07 december 2026",
+        "summary": ""
+      },
+      {
+        "title": "Schaatsplezier in het Stadshart is live te bekijken via Radio Lelystad",
+        "link": "https://radiolelystad.nl/schaatsplezier-in-het-stadshart-live-te-volgens-via-radio-lelystad",
+        "published": "maandag 07 december 2026",
+        "summary": ""
+      },
+      {
+        "title": "Bakker Van Esterik, nu zelf patiënt, hoopt volgend jaar weer te bakken tegen kanker",
+        "link": "https://radiolelystad.nl/bakker-van-westerik-nu-zelf-patient-hoopt-in-27-weer-te-bakken-tegen-kanker",
+        "published": "maandag 07 december 2026",
+        "summary": ""
+      },
+      {
+        "title": "Batavia weet opnieuw niet te winnen",
+        "link": "https://radiolelystad.nl/batavia-weet-opnieuw-niet-te-winnen",
+        "published": "zaterdag 05 december 2026",
+        "summary": ""
+      },
+      {
+        "title": "Unicum morst punten tegen VV Vroomshoopse Boys",
+        "link": "https://radiolelystad.nl/unicum-morst-punten-tegen-vv-vroomshoopse-boys",
+        "published": "zaterdag 05 december 2026",
+        "summary": ""
+      },
+      {
+        "title": "SVL wint uitwedstrijd tegen Wapenveld met 2-3",
+        "link": "https://radiolelystad.nl/svl-wint-uitwedstrijd-tegen-wapenveld-met-2-3",
+        "published": "zaterdag 05 december 2026",
+        "summary": ""
+      },
+      {
+        "title": "IJsbeeldenfestival in Biddinghuizen brengt Iconisch Nederland tot leven",
+        "link": "https://radiolelystad.nl/ijsbeeldenfestival-in-biddinghuizen-brengt-iconisch-nederland-tot-leven",
+        "published": "zaterdag 05 december 2026",
+        "summary": ""
+      },
+      {
+        "title": "PVV wil verder nadenken over stadsverwarming nu de tarieven stijgen",
+        "link": "https://radiolelystad.nl/pvv-wil-verder-nadenken-over-stadsverwarming-nu-de-tarieven-stijgen",
+        "published": "vrijdag 04 december 2026",
+        "summary": ""
+      },
+      {
+        "title": "Lelystad On Ice is geopend: maand lang schaatsplezier in het Stadshart",
+        "link": "https://radiolelystad.nl/lelystad-on-ice-officieel-geopend-maand-lang-schaatsplezier-in-het-stadshart",
+        "published": "donderdag 03 december 2026",
+        "summary": ""
+      },
+      {
+        "title": "Karremans noemt noodbrug over Houtribsluizen kansrijk, maar pas in 2031",
+        "link": "https://radiolelystad.nl/karremans-noemt-noodbrug-over-houtribsluizen-kansrijk-maar-pas-in-2031",
+        "published": "donderdag 03 december 2026",
+        "summary": ""
+      }
+    ],
+    "Nu.nl": [],
     "Flevopost": [
+      {
+        "title": "Lelystad On Ice verruimt openingstijden tijdens kerstvakantie dankzij inzet vrijwilligers",
+        "link": "https://www.flevopost.nl/lelystad/lelystad-on-ice-verruimt-openingstijden-tijdens-kerstvakantie-dankzij-inzet-vrijwilligers/166269555.html",
+        "published": "Wed, 16 Dec 2026 16:15:00 GMT",
+        "summary": ""
+      },
       {
         "title": "Sluiting woning was terecht, maar burgemeester Lelystad had opvang voor kind moeten controleren",
         "link": "https://www.flevopost.nl/lelystad/sluiting-woning-was-terecht-maar-burgemeester-lelystad-had-opvang-voor-kind-moeten-controleren/166259739.html",
@@ -551,310 +860,7 @@
         "summary": ""
       }
     ],
-    "Radio Lelystad": [
-      {
-        "title": "Lelystedelingen die niets in Stadshart te zoeken hebben, rijden nog niet om",
-        "link": "https://radiolelystad.nl/lelystedelingen-die-niets-in-stadshart-te-zoeken-hebben-rijden-nog-niet-om",
-        "published": "woensdag 16 december 2026",
-        "summary": ""
-      },
-      {
-        "title": "Mogelijke aanrander meisjes blijkt 19-jarige zoon van de juf van de kinderopvang",
-        "link": "https://radiolelystad.nl/mogelijke-aanrander-meisjes-blijkt-19-jarige-zoon-van-de-juf-van-hun-kinderopvang",
-        "published": "woensdag 16 december 2026",
-        "summary": ""
-      },
-      {
-        "title": "Ambitie voor Stadshart vraagt om strategie en een agenda, maar wel met minder geld",
-        "link": "https://radiolelystad.nl/ambitie-voor-stadshart-vraagt-om-strategie-en-een-agenda-maar-wel-met-minder-geld",
-        "published": "woensdag 16 december 2026",
-        "summary": ""
-      },
-      {
-        "title": "Tijd was het probleem bij aanvraag vergunning vuurwerkshow in Lelystad-Haven",
-        "link": "https://radiolelystad.nl/tijd-was-het-probleem-bij-aanvraag-vergunning-vuurwerkshow-in-lelystad-haven",
-        "published": "woensdag 16 december 2026",
-        "summary": ""
-      },
-      {
-        "title": "Van eenzame ouderen tot jongeren op fatbikes: rouwen en vieren in een kas op het Dukaatplein",
-        "link": "https://radiolelystad.nl/eenzame-ouderen-en-jongeren-op-fatbikes-rouwen-en-vieren-in-de-kas",
-        "published": "woensdag 16 december 2026",
-        "summary": ""
-      },
-      {
-        "title": "Subsidie op  thuisbatterijen vanaf 12 januari weer aan te vragen",
-        "link": "https://radiolelystad.nl/subsidie-thuisbatterijen-vanaf-12-januari-weer-aan-te-vragen",
-        "published": "woensdag 16 december 2026",
-        "summary": ""
-      },
-      {
-        "title": "Akkoord over bouw noodwoningen voor Oekraïners vanwege sluiting opvang SGL",
-        "link": "https://radiolelystad.nl/raad-stemt-in-met-tijdelijke-woningen-voor-oekrainers-om-noodopvang-sgl-te-kunnen-sluiten",
-        "published": "woensdag 16 december 2026",
-        "summary": ""
-      },
-      {
-        "title": "Gemeenteraad snoept iets van btw-meevaller op nieuwbouw Corneel af voor andere zaken",
-        "link": "https://radiolelystad.nl/gemeenteraad-snoept-iets-van-btw-meevaller-op-nieuwbouw-corneel-af-voor-andere-zaken",
-        "published": "woensdag 16 december 2026",
-        "summary": ""
-      },
-      {
-        "title": "Gedicht van de week: Stilstaan in Gedachten (Juul Baars)",
-        "link": "https://radiolelystad.nl/gedicht-van-de-week-stilstaan-in-gedachten-juul-baars",
-        "published": "woensdag 16 december 2026",
-        "summary": ""
-      },
-      {
-        "title": "Toko Sindjaja maakt zich ernstige zorgen over zijn toekomst nu sloop aanstaande lijkt",
-        "link": "https://radiolelystad.nl/toko-sindjaja-maakt-zich-ernstige-zorgen-over-haar-toekomst-nu-sloop-aanstaande-lijkt",
-        "published": "dinsdag 15 december 2026",
-        "summary": ""
-      },
-      {
-        "title": "Gemeente gaat praten met schietvereniging De Treffers over eventuele andere plek",
-        "link": "https://radiolelystad.nl/gemeente-gaat-in-gesprek-met-schietvereniging-de-treffers-over-eventuele-andere-locatie",
-        "published": "dinsdag 15 december 2026",
-        "summary": ""
-      },
-      {
-        "title": "Minister mag wachten met natuurvergunning Airport tot uitspraak Raad van State",
-        "link": "https://radiolelystad.nl/minister-mag-wachten-met-natuurvergunning-airport-tot-uitspraak-raad-van-state",
-        "published": "dinsdag 15 december 2026",
-        "summary": ""
-      },
-      {
-        "title": "Petitie online voor behoud van het bezoekerscentrum Oostvaardersplassen",
-        "link": "https://radiolelystad.nl/petitie-voor-behoud-bezoekerscentrum-oostvaardersplassen",
-        "published": "dinsdag 15 december 2026",
-        "summary": ""
-      },
-      {
-        "title": "Het nieuwjaarsconcert van het Apollo Ensemble is deze keer Franse barok",
-        "link": "https://radiolelystad.nl/het-nieuwjaarsconcert-van-het-apollo-ensemble-is-dit-jaar-franse-barok",
-        "published": "dinsdag 15 december 2026",
-        "summary": ""
-      },
-      {
-        "title": "Weer eens wat anders dan met de kinderwagen naar het park: zwemles (video)",
-        "link": "https://radiolelystad.nl/weer-eens-wat-anders-dan-met-de-kinderwagen-naar-het-park-zwemles-video",
-        "published": "dinsdag 15 december 2026",
-        "summary": ""
-      },
-      {
-        "title": "Gemeenteraad stemt in met herbenoeming van Mieke Baltus als burgemeester",
-        "link": "https://radiolelystad.nl/gemeenteraad-stemt-in-met-herbenoeming-van-mieke-baltus-als-burgemeester",
-        "published": "maandag 14 december 2026",
-        "summary": ""
-      },
-      {
-        "title": "Noordersluis moet veiliger worden voor fietsers, vindt de wethouder",
-        "link": "https://radiolelystad.nl/noordersluis-moet-veiliger-worden-voor-fietsers-vindt-wethouder",
-        "published": "maandag 14 december 2026",
-        "summary": ""
-      },
-      {
-        "title": "Geen nestelende zwaluwen, reparatie brug Swifterringweg kan binnenkort beginnen",
-        "link": "https://radiolelystad.nl/geen-nestelende-zwaluwen-geconstateerd-reparatie-brug-swifterringweg-kan-beginnen",
-        "published": "maandag 14 december 2026",
-        "summary": ""
-      },
-      {
-        "title": "Tot nader order snelheidsbeperking op Ketelbrug vanwege scheuren in het wegdek",
-        "link": "https://radiolelystad.nl/snelheidsbeperking-op-ketelbrug-vanwege-scheuren-in-het-wegdek",
-        "published": "maandag 14 december 2026",
-        "summary": ""
-      },
-      {
-        "title": "Duizenden mensen komen in de kerststemming tijdens de Lichtjesparade",
-        "link": "https://radiolelystad.nl/duizenden-mensen-komen-in-de-kerststemming-tijdens-de-lichtjesparade",
-        "published": "zondag 13 december 2026",
-        "summary": ""
-      },
-      {
-        "title": "Gelijkspel op Sportpark Langezand, SV Lelystad ’67- Sportclub Deventer eindigt in 1-1",
-        "link": "https://radiolelystad.nl/gelijkspel-op-sportpark-langezand-sv-lelystad-67-sportclub-deventer-eindigt-in-1-1",
-        "published": "zondag 13 december 2026",
-        "summary": ""
-      },
-      {
-        "title": "Unicum verliest wedstrijd tegen MVV én de aansluiting met de top",
-        "link": "https://radiolelystad.nl/unicum-verliest-wedstrijd-tegen-mvv-en-de-aansluiting-met-de-top",
-        "published": "zondag 13 december 2026",
-        "summary": ""
-      },
-      {
-        "title": "SV Batavia verliest met 0-6, doelsaldo nu -50",
-        "link": "https://radiolelystad.nl/sv-batavia-verliest-met-0-6-doelsaldo-nu-50",
-        "published": "zondag 13 december 2026",
-        "summary": ""
-      },
-      {
-        "title": "Geld voor deelname aan sport en cultuur via Jeugdfonds is hard nodig",
-        "link": "https://radiolelystad.nl/geld-voor-deelname-aan-sport-en-cultuur-via-jeugdfonds-is-hard-nodig",
-        "published": "vrijdag 11 december 2026",
-        "summary": ""
-      },
-      {
-        "title": "Jongeren Oost hebben nu eigen plek om met hulp aan hun toekomst te werken: BASE",
-        "link": "https://radiolelystad.nl/jongeren-oost-hebben-nu-eigen-plek-om-mt-hulp-aan-hun-toekomst-te-werken",
-        "published": "vrijdag 11 december 2026",
-        "summary": ""
-      },
-      {
-        "title": "Gemeenteraad Lelystad heeft extra geld voor Batavialand er wel voor over",
-        "link": "https://radiolelystad.nl/gemeenteraad-lelystad-heeft-extra-geld-voor-batavialand-er-voor-over",
-        "published": "vrijdag 11 december 2026",
-        "summary": ""
-      },
-      {
-        "title": "Zuigerplasdreef wordt  2x eenbaans tussen Binnenhavenweg en Agorabaan",
-        "link": "https://radiolelystad.nl/zuigerplasdreef-wordt-tussen-binnenhavenweg-en-agorabaan-twee-keer-eenbaans",
-        "published": "vrijdag 11 december 2026",
-        "summary": ""
-      },
-      {
-        "title": "Meevaller voor poppodium vangt tegenvaller op, maar raad is niet blij",
-        "link": "https://radiolelystad.nl/meevaller-voor-poppodium-vangt-tegenvaller-op-maar-gemeenteraad-is-niet-blij",
-        "published": "vrijdag 11 december 2026",
-        "summary": ""
-      },
-      {
-        "title": "Update: Kamer wil geplande beveiligde rechtbank in Lelystad schrappen",
-        "link": "https://radiolelystad.nl/kamerlid-ellian-wil-geplande-beveiligde-rechtbank-in-lelystad-schrappen",
-        "published": "vrijdag 11 december 2026",
-        "summary": ""
-      },
-      {
-        "title": "Drie mensen aangehouden na anonieme tips over drugshandel",
-        "link": "https://radiolelystad.nl/drie-mensen-aangehouden-na-anonieme-tips-over-drugshandel",
-        "published": "donderdag 10 december 2026",
-        "summary": ""
-      },
-      {
-        "title": "Een week lang geen treinen tussen Lelystad en Zwolle, wel bussen langs alle stations",
-        "link": "https://radiolelystad.nl/een-week-lang-geen-treinen-tussen-lelystad-dronten-en-zwolle",
-        "published": "donderdag 10 december 2026",
-        "summary": ""
-      },
-      {
-        "title": "Experts van buiten gaan ontwikkeling stad begeleiden (en iets doen aan ongelijkheid)",
-        "link": "https://radiolelystad.nl/experts-van-buiten-gaan-ontwikkeling-van-de-stad-begeleiden",
-        "published": "donderdag 10 december 2026",
-        "summary": ""
-      },
-      {
-        "title": "Bewoners Stelling 10 tm 13 willen hun parkeerruimte snel en volledig  voor zichzelf",
-        "link": "https://radiolelystad.nl/bewoners-stelling-10t-m13-willen-hun-parkeerruimte-snel-en-volledig-voor-buurt-alleen",
-        "published": "donderdag 10 december 2026",
-        "summary": ""
-      },
-      {
-        "title": "Doodrijden medebestuurder met dik 195 en show op Snapchat: drie jaar cel",
-        "link": "https://radiolelystad.nl/drie-jaar-cel-na-doodrijden-medebestuurder-met-dik-195-en-show-op-snapchat",
-        "published": "woensdag 09 december 2026",
-        "summary": ""
-      },
-      {
-        "title": "Centrada laat in nieuwe flats zelf een open glasvezelnet aanleggen",
-        "link": "https://radiolelystad.nl/centrada-laat-in-nieuwe-flats-zelf-een-open-glasvezelnet-aanleggen",
-        "published": "woensdag 09 december 2026",
-        "summary": ""
-      },
-      {
-        "title": "Ook legaal gekweekte wiet is niet reukloos, omwonenden van Oostervaart klagen",
-        "link": "https://radiolelystad.nl/ook-legaal-gekweekte-wiet-is-niet-reukloos-omwonenden-van-oostervaart-klagen",
-        "published": "woensdag 09 december 2026",
-        "summary": ""
-      },
-      {
-        "title": "Gedicht van de week: Dit is wat er gebeurt (Nienke van Turnhout)",
-        "link": "https://radiolelystad.nl/gedicht-van-de-week-dit-is-wat-er-gebeurt-nienke-van-turnhout",
-        "published": "woensdag 09 december 2026",
-        "summary": ""
-      },
-      {
-        "title": "Ook Lola Young en Robyn naar Lowlands, Festileaks voorspelt de programmaposter",
-        "link": "https://radiolelystad.nl/ook-lola-young-en-robyn-naar-lowlands-festileaks-voorspelt-de-programmaposter",
-        "published": "dinsdag 08 december 2026",
-        "summary": ""
-      },
-      {
-        "title": "Gezocht: iemand die biosupermarkt De Ekolander overneemt van Thieu en Annie",
-        "link": "https://radiolelystad.nl/gezocht-iemand-die-biosupermarkt-ekolander-overneemt-van-thieu-en-annie",
-        "published": "dinsdag 08 december 2026",
-        "summary": ""
-      },
-      {
-        "title": "Dertig al lopende projecten moeten één kant op: naar een levendig Stadshart",
-        "link": "https://radiolelystad.nl/dertig-al-lopende-projecten-moeten-een-kant-op-naar-een-levendig-stadshart",
-        "published": "dinsdag 08 december 2026",
-        "summary": ""
-      },
-      {
-        "title": "Voorverkoop voor Lowlands begint zaterdag al; prijs niet omhoog gegaan",
-        "link": "https://radiolelystad.nl/voorverkoop-voor-lowlands-start-aanstaande-zaterdag-al",
-        "published": "maandag 07 december 2026",
-        "summary": ""
-      },
-      {
-        "title": "Schaatsplezier in het Stadshart is live te bekijken via Radio Lelystad",
-        "link": "https://radiolelystad.nl/schaatsplezier-in-het-stadshart-live-te-volgens-via-radio-lelystad",
-        "published": "maandag 07 december 2026",
-        "summary": ""
-      },
-      {
-        "title": "Bakker Van Esterik, nu zelf patiënt, hoopt volgend jaar weer te bakken tegen kanker",
-        "link": "https://radiolelystad.nl/bakker-van-westerik-nu-zelf-patient-hoopt-in-27-weer-te-bakken-tegen-kanker",
-        "published": "maandag 07 december 2026",
-        "summary": ""
-      },
-      {
-        "title": "Batavia weet opnieuw niet te winnen",
-        "link": "https://radiolelystad.nl/batavia-weet-opnieuw-niet-te-winnen",
-        "published": "zaterdag 05 december 2026",
-        "summary": ""
-      },
-      {
-        "title": "Unicum morst punten tegen VV Vroomshoopse Boys",
-        "link": "https://radiolelystad.nl/unicum-morst-punten-tegen-vv-vroomshoopse-boys",
-        "published": "zaterdag 05 december 2026",
-        "summary": ""
-      },
-      {
-        "title": "SVL wint uitwedstrijd tegen Wapenveld met 2-3",
-        "link": "https://radiolelystad.nl/svl-wint-uitwedstrijd-tegen-wapenveld-met-2-3",
-        "published": "zaterdag 05 december 2026",
-        "summary": ""
-      },
-      {
-        "title": "IJsbeeldenfestival in Biddinghuizen brengt Iconisch Nederland tot leven",
-        "link": "https://radiolelystad.nl/ijsbeeldenfestival-in-biddinghuizen-brengt-iconisch-nederland-tot-leven",
-        "published": "zaterdag 05 december 2026",
-        "summary": ""
-      },
-      {
-        "title": "PVV wil verder nadenken over stadsverwarming nu de tarieven stijgen",
-        "link": "https://radiolelystad.nl/pvv-wil-verder-nadenken-over-stadsverwarming-nu-de-tarieven-stijgen",
-        "published": "vrijdag 04 december 2026",
-        "summary": ""
-      },
-      {
-        "title": "Lelystad On Ice is geopend: maand lang schaatsplezier in het Stadshart",
-        "link": "https://radiolelystad.nl/lelystad-on-ice-officieel-geopend-maand-lang-schaatsplezier-in-het-stadshart",
-        "published": "donderdag 03 december 2026",
-        "summary": ""
-      },
-      {
-        "title": "Karremans noemt noodbrug over Houtribsluizen kansrijk, maar pas in 2031",
-        "link": "https://radiolelystad.nl/karremans-noemt-noodbrug-over-houtribsluizen-kansrijk-maar-pas-in-2031",
-        "published": "donderdag 03 december 2026",
-        "summary": ""
-      }
-    ],
     "NOS": [],
-    "Nu.nl": [],
     "De Stentor": [
       {
         "title": "Meisje ziet op de opvang een man die sprekend lijkt op haar aanrander: hij blijkt de zoon van de juf",

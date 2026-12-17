@@ -1,7 +1,6 @@
 {
-  "updated": "2026-12-17T17:08:06.416510+00:00",
+  "updated": "2026-12-17T18:08:08.235999+00:00",
   "sources": {
-    "Nu.nl": [],
     "De Stentor": [
       {
         "title": "Stroomnet in Lelystad is rond etenstijd 59 procent drukker dan gemiddeld: in deze buurt is de piek het grootst",
@@ -578,6 +577,12 @@
     ],
     "Omroep Flevoland": [
       {
+        "title": "Flevoland - Nieuwsoverzicht 17/12 | Vier scenario's voor kasteel Almere • Scholen klaar met ingegooide ruiten",
+        "link": "https://www.omroepflevoland.nl/nieuws/535822/nieuwsoverzicht-1712-or-vier-scenario's-voor-kasteel-almere-*-scholen-klaar-met-ingegooide-ruiten",
+        "published": "Thu, 17 Dec 2026 19:30:00 GMT+0200",
+        "summary": ""
+      },
+      {
         "title": "Lelystad - Gratis met het openbaar vervoer: 600 ov-kaarten voor mensen met uitkering",
         "link": "https://www.omroepflevoland.nl/nieuws/535873/gratis-met-het-openbaar-vervoer:-600-ov-kaarten-voor-mensen-met-uitkering",
         "published": "Thu, 17 Dec 2026 16:50:58 GMT+0200",
@@ -870,14 +875,10 @@
         "link": "https://www.omroepflevoland.nl/nieuws/534601/drie-jaar-cel-voor-veroorzaken-dodelijk-ongeluk-oostvaardersdijk:-'waarschuwing-vriend-met-gelach-weggewuifd'",
         "published": "Wed, 09 Dec 2026 14:22:16 GMT+0200",
         "summary": ""
-      },
-      {
-        "title": "Lelystad - Almeers VVD-kamerlid roept kabinet op om bouw beveiligde rechtszaal Lelystad te schrappen",
-        "link": "https://www.omroepflevoland.nl/nieuws/534610/almeers-vvd-kamerlid-roept-kabinet-op-om-bouw-beveiligde-rechtszaal-lelystad-te-schrappen",
-        "published": "Wed, 09 Dec 2026 12:48:02 GMT+0200",
-        "summary": ""
       }
     ],
+    "Nu.nl": [],
+    "NOS": [],
     "Radio Lelystad": [
       {
         "title": "Tijdelijk gratis openbaar vervoer voor mensen met minimumtuitkering",
@@ -1179,7 +1180,6 @@
         "published": "zaterdag 05 december 2026",
         "summary": ""
       }
-    ],
-    "NOS": []
+    ]
   }
 }
